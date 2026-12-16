@@ -1,0 +1,15 @@
+﻿Сборка начата 13.04.2026 11:52:52.
+Уровень детализации журнала: Normal.     1>Проект "E:\пи\2 сем\кпо\6 лабораторная\SE_Lab06S\SE_Lab06L\SE_Lab06L.vcxproj" в узле 3 (целевые объекты Rebuild).
+     1>ClCompile:
+         C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX86\x86\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _LIB /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++20 /permissive- /Fo"Debug\\" /Fd"E:\пи\2 сем\кпо\6 лабораторная\SE_Lab06S\Debug\SE_Lab06L.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt SE_Lab06L.cpp
+         SE_Lab06L.cpp
+       Lib:
+         C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX86\x86\Lib.exe /OUT:"E:\пи\2 сем\кпо\6 лабораторная\SE_Lab06S\Debug\SE_Lab06L.lib" /NOLOGO /MACHINE:X86 Debug\SE_Lab06L.obj
+         SE_Lab06L.vcxproj -> E:\пи\2 сем\кпо\6 лабораторная\SE_Lab06S\Debug\SE_Lab06L.lib
+     1>Сборка проекта "E:\пи\2 сем\кпо\6 лабораторная\SE_Lab06S\SE_Lab06L\SE_Lab06L.vcxproj" завершена (целевые объекты Rebuild).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:03.07

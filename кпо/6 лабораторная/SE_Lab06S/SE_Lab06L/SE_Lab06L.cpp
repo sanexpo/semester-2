@@ -1,0 +1,87 @@
+﻿#include "SE_Lab06L.h"
+#include <iostream>
+namespace Dictionary
+{
+	// Создать экземпляр словаря. 
+	Instance Create(const char* name, int size)
+	{
+		if (strlen(name) >= DICTNAMEMAXSIZE)
+			throw THROW01;
+		if (size > DICTMAXSIZE)
+			throw THROW02;
+		Instance NewDict;
+		strcpy_s(NewDict.name, name);
+		NewDict.maxsize = size;
+		NewDict.size = 0;
+		NewDict.dictionary = new Entry[size];
+		return NewDict;
+	}
+	//Добавить элемент словаря.
+	void AddEntry(Instance& inst, Entry ed)
+	{
+		if (inst.size >= inst.maxsize)
+			throw THROW03;
+		for (int i = 0; i < inst.size; i++)
+			if (inst.dictionary[i].id == ed.id)
+				throw THROW04;
+		inst.dictionary[inst.size] = ed;
+		inst.size++;
+	}
+	//Удалить элемент словаря.
+	void DelEntry(Instance& inst, int id)
+	{
+		for (int i = 0; i < inst.size; i++)
+			if (inst.dictionary[i].id == id)
+			{
+				for (int j = i; j < inst.size - 1; j++)
+					inst.dictionary[j] = inst.dictionary[j + 1];
+				inst.size--;
+				return;
+			}
+		throw THROW06;
+	}
+	//Изменить элемент словаря.
+	void UpdEntry(Instance& inst, int id, Entry new_ed)
+	{
+		bool found = false;
+		for (int i = 0; i < inst.size; i++)
+		{
+			if (inst.dictionary[i].id == id)
+			{
+				for (int j = 0; j < inst.size; j++)
+					if (j != i && inst.dictionary[j].id == new_ed.id)
+						throw THROW08;
+				found = true;
+				inst.dictionary[i] = new_ed;
+				break;
+			}
+		}
+		if (!found)
+			throw THROW07;
+	}
+	//Получить элемент словаря. 
+	Entry GetEntry(Instance& inst, int id)
+	{
+		for (int i = 0; i < inst.size; i++)
+			if (inst.dictionary[i].id == id)
+				return inst.dictionary[i];
+		throw THROW05;
+	}
+	//Удалить элементы словаря.  
+	void Delete(Instance& d)
+	{
+		delete[] d.dictionary;
+		d.dictionary = nullptr;
+		d.size = 0;
+		d.maxsize = 0;
+	}
+	//Распечатать элементы словаря. 
+	void Print(Instance& d)
+	{
+		std::cout << "--------- " << d.name << " ------------" << std::endl;
+		for (int i = 0; i < d.size; i++)
+		{
+			std::cout << d.dictionary[i].id << " " << d.dictionary[i].name << std::endl;
+		}
+	}
+}
