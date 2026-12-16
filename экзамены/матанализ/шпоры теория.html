@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Шпаргалки МА II</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@400;700&display=swap');
+  *{box-sizing:border-box;margin:0;padding:0;}
+  :root{--acc:#1a3a5c;--lb:#ddeafc;--br:#7a9ec5;--cut:#bbb;}
+  body{background:#bbb;font-family:'PT Sans Narrow','Arial Narrow',sans-serif;font-size:7pt;line-height:1.3;color:#111;}
+  .page{background:#fff;width:210mm;margin:8mm auto;padding:4mm;display:grid;grid-template-columns:repeat(3,1fr);align-items:start;box-shadow:0 2px 14px #0005;}
+  .card{border:1px dashed var(--cut);padding:2.5mm 3mm;display:flex;flex-direction:column;gap:1px;}
+  .hd{display:flex;gap:3px;align-items:flex-start;border-bottom:1.5px solid var(--br);padding-bottom:2px;margin-bottom:2px;}
+  .n{font-weight:700;font-size:8.5pt;color:#fff;background:var(--acc);border-radius:2px;padding:0 4px;flex-shrink:0;line-height:1.55;}
+  .t{font-weight:700;font-size:6.8pt;color:var(--acc);line-height:1.25;}
+  p{margin:1px 0;}
+  b{font-weight:700;}
+  .it{padding-left:8px;text-indent:-8px;}
+  .it::before{content:"▸ ";color:var(--acc);}
+  /* KaTeX display blocks — give them the highlighted-box style */
+  .katex-display{
+    background:var(--lb);
+    border-left:2px solid var(--br);
+    border-radius:0 2px 2px 0;
+    margin:2px 0 !important;
+    padding:1px 4px !important;
+    overflow-x:auto;
+    text-align:left !important;
+  }
+  .katex{font-size:0.88em;}
+  @media print{body{background:#fff;}.page{margin:0;box-shadow:none;width:100%;}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- ▌1 -->
+<div class="card">
+<div class="hd"><span class="n">1</span><span class="t">Определённый интеграл. Геом. смысл. Условия интегрируемости</span></div>
+<p>Разбиение $[a,b]$: $\Delta x_i=x_i-x_{i-1}$, $d_n=\max\Delta x_i$. Выбрать $\xi_i\in[x_{i-1},x_i]$:</p>
+$$\sigma_n = \sum_{i=1}^{n} f(\xi_i)\,\Delta x_i \;\xrightarrow{d_n\to 0}\; \int_a^b f(x)\,dx$$
+<p><b>Геом.</b> (f≥0): ОИ = площадь криволинейной трапеции.<br>
+<b>Мех.</b>: масса стержня $m=\int_a^b\rho(x)\,dx$.</p>
+<div class="it"><b>Необх.:</b> f интегрируема $\Rightarrow$ f ограничена.</div>
+<div class="it"><b>Достат.:</b> f непрерывна $\Rightarrow$ f интегрируема.</div>
+</div>
+
+<!-- ▌2 -->
+<div class="card">
+<div class="hd"><span class="n">2</span><span class="t">Основные свойства определённого интеграла</span></div>
+<div class="it">$\int_a^b 1\,dx = b-a$; $\;\int_a^a f\,dx=0$; $\;\int_a^b=-\int_b^a$</div>
+<div class="it"><b>Линейность:</b> $\int C f\,dx=C\!\int\! f\,dx$; $\;\int(f\pm g)=\int\!f\pm\int\!g$</div>
+<div class="it"><b>Аддитивность:</b> $\int_a^b=\int_a^c+\int_c^b$ для любого $c$</div>
+<div class="it"><b>Монотонность:</b> $f\leq g\Rightarrow\int_a^b f\,dx\leq\int_a^b g\,dx$</div>
+<div class="it"><b>Оценка</b> ($m=\min f,\;M=\max f$):</div>
+$$m(b-a)\;\leq\;\int_a^b f(x)\,dx\;\leq\; M(b-a)$$
+<div class="it"><b>Теор. о среднем:</b> $\exists\,c\!\in\!(a,b)$: $\int_a^b\!f\,dx = f(c)(b-a)$</div>
+</div>
+
+<!-- ▌3 -->
+<div class="card">
+<div class="hd"><span class="n">3</span><span class="t">Оценки интегралов. Теорема о среднем значении</span></div>
+<p>Пусть $f$ непрерывна на $[a,b]$, $m=\min f$, $M=\max f$. Из свойства монотонности:</p>
+$$m(b-a)\;\leq\;\int_a^b f(x)\,dx\;\leq\; M(b-a)$$
+<p>Так как $m\leq\frac{1}{b-a}\int_a^b f\,dx\leq M$, по теореме о промеж. значении:</p>
+$$\exists\,c\in(a,b):\quad\int_a^b f(x)\,dx \;=\; f(c)\cdot(b-a)$$
+<p><b>Среднее значение</b> $f$ на $[a,b]$: $\;f(c)=\dfrac{1}{b-a}\displaystyle\int_a^b f(x)\,dx$</p>
+<p><b>Геом.:</b> площадь трапеции = площадь прямоугольника $\;(b-a)\times f(c)$.</p>
+</div>
+
+<!-- ▌4 -->
+<div class="card">
+<div class="hd"><span class="n">4</span><span class="t">Интеграл с переменным верхним пределом. Формула Н–Л</span></div>
+<p><b>Функция переменного верхнего предела</b> (непрерывна на $[a,b]$):</p>
+$$\Phi(x)=\int_a^x f(t)\,dt$$
+<p><b>Теорема:</b> в точках непрерывности $f$ производная равна подынтегральной функции:</p>
+$$\Phi'(x)=\frac{d}{dx}\int_a^x f(t)\,dt = f(x)$$
+<p>То есть $\Phi$ — первообразная для $f$. Отсюда:</p>
+<p><b>Формула Ньютона–Лейбница</b> ($F$ — любая первообразная $f$):</p>
+$$\int_a^b f(x)\,dx \;=\; F(x)\Big|_a^b \;=\; F(b)-F(a)$$
+</div>
+
+<!-- ▌5 -->
+<div class="card">
+<div class="hd"><span class="n">5</span><span class="t">Замена переменной и ИПЧ в ОИ. Чётные / нечётные</span></div>
+<p><b>Интегрирование по частям</b> ($u,v$ — непр. дифференцируемы):</p>
+$$\int_a^b u\,dv \;=\; \bigl[uv\bigr]_a^b \;-\; \int_a^b v\,du$$
+<p><b>Замена</b> $x=\varphi(t)$, $\varphi(t_0)=a$, $\varphi(t_1)=b$ (⚠ пересчитывать пределы!):</p>
+$$\int_a^b f(x)\,dx \;=\; \int_{t_0}^{t_1} f\!\bigl(\varphi(t)\bigr)\,\varphi'(t)\,dt$$
+<p><b>Симм. промежуток</b> $[-a,a]$:</p>
+$$\text{нечётная: }\int_{-a}^a f\,dx=0;\qquad\text{чётная: }\int_{-a}^a f\,dx=2\int_0^a f\,dx$$
+</div>
+
+<!-- ▌6 -->
+<div class="card">
+<div class="hd"><span class="n">6</span><span class="t">НИ с бесконечными пределами. Признаки сравнения</span></div>
+<p><b>Определение</b> (НИ 1-го рода):</p>
+$$\int_a^{+\infty}f\,dx=\lim_{A\to+\infty}\int_a^A f\,dx$$
+<p>Аналогично $\int_{-\infty}^b$ и $\int_{-\infty}^{+\infty}$ (разбивается в точке $c$).</p>
+<div class="it"><b>Непредельный:</b> $0\!\leq\! f\!\leq\! g$: из $\int\!g$ сх. $\Rightarrow\!\int\!f$ сх.; из $\int\!f$ расх. $\Rightarrow\!\int\!g$ расх.</div>
+<div class="it"><b>Предельный:</b> $\lim_{x\to+\infty}\!\tfrac{f}{g}=L\!\in\!(0,+\infty)$ $\Rightarrow$ $\int\!f$ и $\int\!g$ — одновременно.</div>
+<p><b>Эталон:</b> $\displaystyle\int_1^{+\infty}\!\frac{dx}{x^n}$ — сх. при $n>1$, расх. при $n\leq 1$.</p>
+</div>
+
+<!-- ▌7 -->
+<div class="card">
+<div class="hd"><span class="n">7</span><span class="t">НИ от неограниченных функций. Признаки сравнения</span></div>
+<p>Особенность — точка $c$, где $f$ не ограничена. <b>НИ 2-го рода</b>:</p>
+$$\text{особ. в }c=b:\quad\int_a^b\!f\,dx=\lim_{\varepsilon\to 0^+}\int_a^{b-\varepsilon}\!f\,dx$$
+$$\text{особ. в }c=a:\quad\int_a^b\!f\,dx=\lim_{\varepsilon\to 0^+}\int_{a+\varepsilon}^b\!f\,dx$$
+<p>Если $c\in(a,b)$ — разбить на два по аддитивности.</p>
+<p><b>Признаки сравнения</b> — те же формы (вблизи точки $c$).</p>
+<p><b>Эталон:</b> $\displaystyle\int_0^b\!\frac{dx}{x^n}$ — сх. при $n<1$, расх. при $n\geq 1$.</p>
+</div>
+
+<!-- ▌8 -->
+<div class="card">
+<div class="hd"><span class="n">8</span><span class="t">Геометрические приложения ОИ</span></div>
+<div class="it"><b>Площадь</b> ($f_2\geq f_1$): $S=\displaystyle\int_a^b\bigl[f_2(x)-f_1(x)\bigr]\,dx$</div>
+<div class="it"><b>Длина дуги</b> $y=y(x)$: $L=\displaystyle\int_a^b\sqrt{1+\bigl(y'\bigr)^2}\,dx$</div>
+<div class="it"><b>Объём по сечениям</b> $S(x)$: $V=\displaystyle\int_a^b S(x)\,dx$</div>
+<div class="it"><b>Объём вращения</b> вокруг $Ox$: $V_x=\pi\displaystyle\int_a^b\bigl[f(x)\bigr]^2\,dx$</div>
+<div class="it"><b>Поверхность вращения</b> вокруг $Ox$:</div>
+$$S_x=2\pi\int_a^b f(x)\,\sqrt{1+\bigl[f'(x)\bigr]^2}\,dx$$
+<div class="it"><b>Работа:</b> $A=\displaystyle\int_a^b F(x)\,dx$</div>
+</div>
+
+<!-- ▌9 -->
+<div class="card">
+<div class="hd"><span class="n">9</span><span class="t">Двойной интеграл: свойства, геом. и физ. смысл</span></div>
+<p>Разбиение $D$ на части $\Delta S_i$, $M_i\in D_i$:</p>
+$$\iint_D f\,dxdy = \lim_{d_n\to 0}\sum_i f(M_i)\,\Delta S_i$$
+<p>Свойства аналогичны ОИ: линейность, аддитивность, монотонность.</p>
+<p><b>Теор. о среднем:</b> $\exists\,(\alpha,\beta)\!\in\! D$: $\iint_D\!f\,dxdy=f(\alpha,\beta)\cdot S_D$.</p>
+<div class="it"><b>Геом.:</b> $\iint_D dxdy=S_D$; при $f\!\geq\!0$ — объём под поверхностью $z=f(x,y)$.</div>
+<div class="it"><b>Масса</b> пластины с плотностью $\gamma(x,y)$: $m=\iint_D\gamma\,dxdy$</div>
+<div class="it"><b>Центр масс:</b> $x_c=\tfrac{1}{m}\iint x\gamma\,dxdy$, $\;y_c=\tfrac{1}{m}\iint y\gamma\,dxdy$</div>
+</div>
+
+<!-- ▌10 -->
+<div class="card">
+<div class="hd"><span class="n">10</span><span class="t">Вычисление двойного интеграла (повторные интегралы)</span></div>
+<p>Двойной интеграл сводится к двум последовательным ОИ.</p>
+<p><b>Внешнее по $x$</b> ($y_1(x)\leq y\leq y_2(x)$, $a\leq x\leq b$):</p>
+$$\iint_D f\,dxdy = \int_a^b dx\int_{y_1(x)}^{y_2(x)} f(x,y)\,dy$$
+<p><b>Внешнее по $y$</b> ($x_1(y)\leq x\leq x_2(y)$, $c\leq y\leq d$):</p>
+$$\iint_D f\,dxdy = \int_c^d dy\int_{x_1(y)}^{x_2(y)} f(x,y)\,dx$$
+<p>Сначала внутренний интеграл (внешняя переменная — параметр). Пределы внешнего — всегда постоянные.</p>
+</div>
+
+<!-- ▌11 -->
+<div class="card">
+<div class="hd"><span class="n">11</span><span class="t">Криволинейный интеграл 1-го рода (по длине дуги)</span></div>
+$$\int_L f(x,y)\,d\ell = \lim_{d\to 0}\sum f(M_i)\,\Delta\ell_i$$
+<p><b>Вычисление</b> при $y=y(x)$, $x\in[a,b]$:</p>
+$$\int_L f\,d\ell = \int_a^b f\!\bigl(x,y(x)\bigr)\sqrt{1+(y')^2}\,dx$$
+<p><b>Параметрически</b> $x=x(t)$, $y=y(t)$, $t\in[t_1,t_2]$:</p>
+$$\int_L f\,d\ell = \int_{t_1}^{t_2} f\!\bigl(x(t),y(t)\bigr)\sqrt{(x')^2+(y')^2}\,dt$$
+<div class="it"><b>Геом.</b> ($f\!=\!1$): $\int_L d\ell$ = длина дуги $L$.</div>
+<div class="it"><b>Физ.:</b> $m_L=\int_L\rho(x,y)\,d\ell$ — масса дуги.</div>
+</div>
+
+<!-- ▌12 -->
+<div class="card">
+<div class="hd"><span class="n">12</span><span class="t">Понятия ДУ. Задача Коши. Теорема существования и единственности</span></div>
+<p><b>ДУ $n$-го порядка:</b> $y^{(n)}=f(x,y,y',\ldots,y^{(n-1)})$.</p>
+<div class="it"><b>Общее решение:</b> $y(x;C_1,\ldots,C_n)$ — $n$ произвольных постоянных.</div>
+<div class="it"><b>Частное:</b> $C_i$ зафиксированы. <b>Особое:</b> не получается из общего.</div>
+<p><b>Задача Коши:</b> найти решение с $y(x_0)=y_0,\;y'(x_0)=y_0',\;\ldots$</p>
+<p><b>Теорема (1-й порядок):</b> если $f$ и $\partial f/\partial y$ непрерывны в окр. $(x_0,y_0)$, то $\exists!$ решение задачи Коши $y'=f(x,y)$, $y(x_0)=y_0$.</p>
+</div>
+
+<!-- ▌13 -->
+<div class="card">
+<div class="hd"><span class="n">13</span><span class="t">Основные типы ДУ 1-го порядка и методы решения</span></div>
+<div class="it"><b>Разд. переменные</b> $y'=P(x)Q(y)$: разделить $\frac{dy}{Q(y)}=P(x)\,dx$, интегрировать.</div>
+<div class="it"><b>Однородное</b> $y'=\varphi(y/x)$: замена $y=u(x)\cdot x$, $y'=u+xu'$ — разд. перем.</div>
+<div class="it"><b>Линейное</b> $y'+p(x)y=q(x)$: замена $y=u(x)\cdot v(x)$ (метод Бернулли):<br>
+$v'+pv=0$ → $v(x)$; затем $u'v=q$ → $u(x)$.</div>
+<div class="it"><b>Бернулли</b> $y'+py=q\,y^n$: та же замена $y=u\cdot v$.</div>
+$$\begin{array}{ll}f=\varphi(x)\psi(y) & \text{разд. перем.}\\f(tx,ty)=f & \text{однородное, }y=ux\\f=q-py & \text{линейное}\\f=qy^n-py & \text{Бернулли}\end{array}$$
+</div>
+
+<!-- ▌14 -->
+<div class="card">
+<div class="hd"><span class="n">14</span><span class="t">ДУ 2-го порядка, допускающие понижение порядка</span></div>
+<p><b>Случай 1 — нет $y$:</b> $F(x,y',y'')=0$. Замена $z=y'$, $z'=y''$:</p>
+$$F(x,z,z')=0 \;\Rightarrow\; z(x;C_1) \;\Rightarrow\; y=\int z\,dx+C_2$$
+<p><b>Случай 2 — нет $x$:</b> $F(y,y',y'')=0$. Замена $z=y'$, незав. перем. — $y$:</p>
+$$y''=\frac{dz}{dx}=z\,\frac{dz}{dy} \;\Rightarrow\; F\!\left(y,z,z\tfrac{dz}{dy}\right)=0$$
+<p>Найдя $z=z(y;C_1)$, из $\dfrac{dy}{dx}=z(y;C_1)$ разделяем и интегрируем → $y(x;C_1,C_2)$.</p>
+</div>
+
+<!-- ▌15 -->
+<div class="card">
+<div class="hd"><span class="n">15</span><span class="t">ЛОДУ $n$-го порядка. Структура общего решения</span></div>
+$$y^{(n)}+a_1(x)y^{(n-1)}+\cdots+a_n(x)y=0$$
+<p>Лин. комбинация решений — решение. Решения $y_1,\ldots,y_n$ <b>линейно независимы</b>, если $\alpha_1y_1+\cdots+\alpha_ny_n\equiv 0\;\Rightarrow$ все $\alpha_i=0$.</p>
+<p><b>ФСР</b> — $n$ линейно независимых решений.</p>
+<p><b>Критерий (вронскиан):</b> ФСР $\Leftrightarrow$ $W(x)\neq 0$ хотя бы в одной точке, где $W=\det\|y_i^{(j-1)}\|$.</p>
+<p><b>Общее решение:</b></p>
+$$y_{\text{оо}}=C_1 y_1(x)+C_2 y_2(x)+\cdots+C_n y_n(x)$$
+</div>
+
+<!-- ▌16 -->
+<div class="card">
+<div class="hd"><span class="n">16</span><span class="t">Решение ЛОДУ 2-го порядка с постоянными коэффициентами</span></div>
+<p>$y''+py'+qy=0$. Ищем $y=e^{\lambda x}$ → <b>хар. уравнение:</b></p>
+$$\lambda^2+p\lambda+q=0,\qquad D=p^2-4q$$
+<div class="it"><b>$D>0$</b>: корни $\lambda_1\neq\lambda_2$ вещественные:<br>
+$y_{\text{оо}}=C_1 e^{\lambda_1 x}+C_2 e^{\lambda_2 x}$</div>
+<div class="it"><b>$D=0$</b>: кратный корень $\lambda_1=\lambda_2=\lambda$:<br>
+$y_{\text{оо}}=(C_1+C_2 x)\,e^{\lambda x}$</div>
+<div class="it"><b>$D<0$</b>: $\lambda_{1,2}=\alpha\pm\beta i$ $\bigl(\alpha=-p/2,\;\beta=\sqrt{4q-p^2}/2\bigr)$:<br>
+$y_{\text{оо}}=e^{\alpha x}(C_1\cos\beta x+C_2\sin\beta x)$</div>
+<p><b>ЛОДУ $n$-го:</b> корень $\lambda$ кратн. $k$ → $k$ решений: $e^{\lambda x},xe^{\lambda x},\ldots,x^{k-1}e^{\lambda x}$. Пара $\alpha\!\pm\!\beta i$ кратн. $k$ → $2k$ решений (умножить на $1,x,\ldots,x^{k-1}$).</p>
+</div>
+
+<!-- ▌17 -->
+<div class="card">
+<div class="hd"><span class="n">17</span><span class="t">ЛНДУ: структура общего решения. Метод вариации постоянных</span></div>
+<p>ЛНДУ: $y^{(n)}+a_1y^{(n-1)}+\cdots+a_ny=f(x)$, $f\not\equiv 0$.</p>
+<p><b>Теорема о структуре:</b></p>
+$$y_{\text{он}}=y_{\text{оо}}+y_{\text{чн}}=C_1y_1+\cdots+C_ny_n+y_{\text{чн}}$$
+<p><b>Метод Лагранжа</b> (для любой $f$) для $n=2$: ищем $y_{\text{чн}}=C_1(x)y_1+C_2(x)y_2$. Система:</p>
+$$C_1'\,y_1+C_2'\,y_2=0$$
+$$C_1'\,y_1'+C_2'\,y_2'=f(x)$$
+<p>Решить по Крамеру → $C_1'(x),C_2'(x)$ → проинтегрировать.</p>
+</div>
+
+<!-- ▌18 -->
+<div class="card">
+<div class="hd"><span class="n">18</span><span class="t">Метод неопредел. коэффициентов для ЛНДУ со спец. правой частью</span></div>
+<p><b>Спец. правая часть</b> ($P_n,Q_m$ — многочлены степ. $n,m$; $\alpha,\beta\in\mathbb{R}$):</p>
+$$f(x)=e^{\alpha x}\bigl[P_n(x)\cos\beta x+Q_m(x)\sin\beta x\bigr]$$
+<p>Контрольная постоянная: $\mu=\alpha+\beta i$.</p>
+<p><b>Вид частного решения</b> ($\nu=\max(n,m)$; $\tilde{P}_\nu,\tilde{Q}_\nu$ — с неизвестными коэф.):</p>
+$$y_{\text{чн}}=x^k e^{\alpha x}\bigl[\tilde{P}_\nu(x)\cos\beta x+\tilde{Q}_\nu(x)\sin\beta x\bigr]$$
+<div class="it">$k=0$: $\mu$ не корень хар. ур.; $\;k=1$: простой; $\;k=2$: двукратный.</div>
+<p>Подставить $y_{\text{чн}}$ в ур., приравнять коэффициенты при одинаковых функциях.</p>
+</div>
+
+<!-- ▌19 -->
+<div class="card">
+<div class="hd"><span class="n">19</span><span class="t">Методы решения ЛНДУ. Теорема о наложении решений</span></div>
+<div class="it"><b>МНК</b> — только при спец. правой части $f=e^{\alpha x}[P_n\cos\beta x+Q_m\sin\beta x]$. Написать вид $y_{\text{чн}}$, подставить, приравнять коэффициенты.</div>
+<div class="it"><b>Метод Лагранжа</b> — при любой непрерывной $f$. Требует ФСР. Крамер + интегрирование (см. №17).</div>
+<p><b>Теорема о наложении:</b> если $f=f_1+\cdots+f_k$, то</p>
+$$y_{\text{чн}}=y_{\text{чн}_1}+y_{\text{чн}_2}+\cdots+y_{\text{чн}_k}$$
+<p>Каждое $y_{\text{чн}_i}$ — частное решение с правой частью $f_i(x)$. Сложную $f$ можно разбить на простые слагаемые.</p>
+</div>
+
+<!-- ▌20 -->
+<div class="card">
+<div class="hd"><span class="n">20</span><span class="t">Числовые ряды. Необходимый признак сходимости. Свойства</span></div>
+<p>$\sum_{n=1}^\infty a_n=a_1+a_2+\cdots$; $\;S_n=a_1+\cdots+a_n$ — частичная сумма.</p>
+<p><b>Сходится:</b> $\exists\,\lim_{n\to\infty}S_n=S$ (сумма ряда); иначе — расходится.</p>
+<p><b>Необходимый признак:</b></p>
+$$\sum a_n\text{ сх.}\;\Rightarrow\; a_n\to 0\text{ при }n\to\infty$$
+<p>⚠ Обратное неверно! ($\sum 1/n$: $1/n\to 0$, но ряд расходится.)</p>
+<p><b>Признак расходимости:</b> $\lim a_n\neq 0\;\Rightarrow$ ряд расходится.</p>
+<div class="it">Линейность: $\sum ca_n=cS$; $\;\sum(a_n\pm b_n)=S_1\pm S_2$.</div>
+<div class="it">Конечное число членов не меняет сходимость.</div>
+</div>
+
+<!-- ▌21 -->
+<div class="card">
+<div class="hd"><span class="n">21</span><span class="t">Достаточные признаки сходимости рядов с положительными членами</span></div>
+<div class="it"><b>Интегральный Коши:</b> $f(x)\geq 0$, убывает, $a_n=f(n)$ — тогда $\sum a_n$ и $\int_1^\infty\! f\,dx$ сходятся / расходятся одновременно.</div>
+<div class="it"><b>Сравнения (непредельный):</b> $0\!<\!a_n\!\leq\! b_n$: из $\sum b_n$ сх. $\Rightarrow\sum a_n$ сх.</div>
+<div class="it"><b>Сравнения (предельный):</b> $\lim\frac{a_n}{b_n}=c\in(0,+\infty)$ $\Rightarrow$ $\sum a_n$ и $\sum b_n$ — одновременно.</div>
+<div class="it"><b>Даламбер:</b> $l=\lim\frac{a_{n+1}}{a_n}$: $l\!<\!1$ сх.; $l\!>\!1$ расх.; $l=1$ — ?. Удобен при $n!,\,q^n$.</div>
+<div class="it"><b>Коши (радик.):</b> $l=\lim\sqrt[n]{a_n}$: те же правила. Удобен при $(\cdots)^n$.</div>
+<p><b>Эталоны:</b> геом. прогрессия $\sum q^n$ (сх. $|q|\!<\!1$); $\sum 1/n^\alpha$ (сх. $\alpha\!>\!1$).</p>
+</div>
+
+<!-- ▌22 -->
+<div class="card">
+<div class="hd"><span class="n">22</span><span class="t">Гармонический ряд. Обобщённый гармонический ряд</span></div>
+<p><b>Гармонический ряд</b> $\sum_{n=1}^\infty\!\tfrac{1}{n}=1+\tfrac{1}{2}+\tfrac{1}{3}+\cdots$ — <b>расходится</b> (хотя $1/n\to 0$).</p>
+<p><b>Доказательство:</b> $S_{2n}-S_n=\tfrac{1}{n+1}+\cdots+\tfrac{1}{2n}\geq\tfrac{n}{2n}=\tfrac{1}{2}$. Если бы ряд сходился — $S_{2n}-S_n\to 0$: противоречие.</p>
+<p><b>Обобщённый гармонический ряд</b> (ряд Дирихле):</p>
+$$\sum_{n=1}^\infty \frac{1}{n^\alpha}:\quad\text{сх. при }\alpha>1,\quad\text{расх. при }\alpha\leq 1$$
+<p>Доказывается через интегральный признак: $\int_1^\infty dx/x^\alpha$ сх. $\Leftrightarrow$ $\alpha>1$.</p>
+<p>Стандартный эталон при признаках сравнения. Для $\sum P(n)/Q(n)$ (степ. $k$ и $l$): взять $\alpha=l-k$.</p>
+</div>
+
+<!-- ▌23 -->
+<div class="card">
+<div class="hd"><span class="n">23</span><span class="t">Знакопеременные ряды. Абс./усл. сходимость. Признак Лейбница</span></div>
+<div class="it"><b>Абс. сходимость:</b> $\sum|u_n|$ сх. $\Rightarrow\sum u_n$ сх. Такие ряды можно переставлять и перемножать.</div>
+<div class="it"><b>Условная:</b> $\sum u_n$ сх., но $\sum|u_n|$ расх. ⚠ По теор. Римана: переставляя члены — любая сумма!</div>
+<p><b>Знакочередующийся ряд:</b> $\sum(-1)^{n+1}a_n=a_1-a_2+a_3-\cdots$, $a_n>0$.</p>
+<p><b>Признак Лейбница:</b> если 1) $a_n$ монотонно убывает и 2) $a_n\to 0$, то ряд сходится:</p>
+$$S\leq a_1,\qquad |R_n|=|S-S_n|\leq a_{n+1}$$
+<p>Оценка остатка: не превосходит по модулю первого отброшенного члена.</p>
+</div>
+
+<!-- ▌24 -->
+<div class="card">
+<div class="hd"><span class="n">24</span><span class="t">Степенные ряды. Область сходимости. Теорема Абеля</span></div>
+<p>Степенной ряд: $\sum_{n=0}^\infty c_n x^n=c_0+c_1x+c_2x^2+\cdots$</p>
+<p><b>Теорема Абеля:</b> сх. при $x_0\neq 0$ $\Rightarrow$ абс. сх. при $|x|<|x_0|$; расх. при $x^*$ $\Rightarrow$ расх. при $|x|>|x^*|$.</p>
+<p><b>Радиус сходимости</b> $R$ (ряд абс. сх. при $|x|<R$, расх. при $|x|>R$):</p>
+$$R=\lim_{n\to\infty}\left|\frac{c_n}{c_{n+1}}\right|\quad\text{(или через признак Даламбера)}$$
+<p>Интервал сходимости $(-R,R)$. Концы $x=\pm R$ — проверять подстановкой отдельно.</p>
+<div class="it">Внутри: можно почленно дифф-ть и инт-ть ($R$ не меняется).</div>
+<div class="it">Сумма ряда — непрерывная функция на $(-R,R)$.</div>
+</div>
+
+<!-- ▌25 -->
+<div class="card">
+<div class="hd"><span class="n">25</span><span class="t">Ряды Тейлора и Маклорена. Основные разложения</span></div>
+<p><b>Ряд Тейлора</b> в окрестности $x=a$ (сходится к $f$, если $|f^{(n)}|\leq M$):</p>
+$$f(x)=\sum_{n=0}^\infty\frac{f^{(n)}(a)}{n!}(x-a)^n$$
+<p>При $a=0$ — <b>ряд Маклорена</b>. Основные разложения:</p>
+$$e^x=\sum_{n=0}^\infty\frac{x^n}{n!},\quad x\in(-\infty,+\infty)$$
+$$\sin x=\sum_{n=0}^\infty\frac{(-1)^n x^{2n+1}}{(2n+1)!},\quad\cos x=\sum_{n=0}^\infty\frac{(-1)^n x^{2n}}{(2n)!}$$
+$$\frac{1}{1-x}=\sum_{n=0}^\infty x^n,\; x\!\in\!(-1,1);\quad\ln(1+x)=\sum_{n=1}^\infty\frac{(-1)^{n+1}x^n}{n},\; x\!\in\!(-1,1]$$
+$$\arctan x=\sum_{n=0}^\infty\frac{(-1)^n x^{2n+1}}{2n+1},\quad x\in[-1,1]$$
+</div>
+
+<!-- ▌26 -->
+<div class="card">
+<div class="hd"><span class="n">26</span><span class="t">Применение степенных рядов в приближённых вычислениях</span></div>
+<div class="it"><b>Значение функции:</b> разложить $f$ в ряд, брать члены пока $|a_{n+1}|<\varepsilon$. Для ряда Лейбница: $|R_n|\leq|a_{n+1}|$. Пример: $e^{0.1}\approx 1+0.1+0.005\approx 1.105$.</div>
+<div class="it"><b>Определённый интеграл</b> (нет элементарной первообразной): разложить подынтегральную функцию в ряд и интегрировать почленно:
+$$\int_a^b f\,dx\approx\left[c_0 x+\frac{c_1 x^2}{2}+\frac{c_2 x^3}{3}+\cdots\right]_a^b$$</div>
+<div class="it"><b>Решение ДУ</b> $y'=f(x,y)$, $y(x_0)=y_0$: искать в виде ряда Тейлора; производные $y'',y''',\ldots$ находить из ДУ, подставляя нач. условие.</div>
+</div>
+
+<!-- ▌27 -->
+<div class="card">
+<div class="hd"><span class="n">27</span><span class="t">Ряды Фурье. Теорема Дирихле. Чётные / нечётные функции</span></div>
+<p><b>Ряд Фурье</b> функции $f$ с периодом $T=2l$:</p>
+$$f(x)\sim\frac{a_0}{2}+\sum_{n=1}^\infty\!\left(a_n\cos\frac{\pi nx}{l}+b_n\sin\frac{\pi nx}{l}\right)$$
+$$a_0=\frac{1}{l}\int_{-l}^{l}f\,dx;\quad a_n=\frac{1}{l}\int_{-l}^{l}f\cos\frac{\pi nx}{l}dx;\quad b_n=\frac{1}{l}\int_{-l}^{l}f\sin\frac{\pi nx}{l}dx$$
+<p><b>Теорема Дирихле:</b> $f$ кусочно-непр. и монот. → ряд сходится; $S(x_0)=f(x_0)$ в точке непр.; $S(x_0)=\tfrac{f(x_0^+)+f(x_0^-)}{2}$ в точке разрыва 1-го рода.</p>
+<div class="it"><b>Чётная</b> $f$ ($b_n=0$): $a_n=\tfrac{2}{l}\int_0^l f\cos\tfrac{\pi nx}{l}dx$.</div>
+<div class="it"><b>Нечётная</b> $f$ ($a_n=0$): $b_n=\tfrac{2}{l}\int_0^l f\sin\tfrac{\pi nx}{l}dx$.</div>
+</div>
+
+<!-- ▌28 -->
+<div class="card">
+<div class="hd"><span class="n">28</span><span class="t">Комплексная форма ряда Фурье</span></div>
+<p>Используем $\cos\varphi=\tfrac{e^{i\varphi}+e^{-i\varphi}}{2}$, $\sin\varphi=\tfrac{e^{i\varphi}-e^{-i\varphi}}{2i}$. Тригонометрический ряд → комплексная форма:</p>
+$$f(x)=\sum_{n=-\infty}^{+\infty}c_n\,e^{i\pi nx/l}$$
+$$c_n=\frac{1}{2l}\int_{-l}^{l}f(x)\,e^{-i\pi nx/l}dx,\quad n=0,\pm1,\pm2,\ldots$$
+<p><b>Связь:</b> $c_0=a_0/2$; $c_n=(a_n-ib_n)/2$; $c_{-n}=(a_n+ib_n)/2$.</p>
+<p><b>Равенство Парсеваля:</b> $\displaystyle\sum_{-\infty}^{+\infty}|c_n|^2=\frac{1}{2l}\int_{-l}^{l}|f|^2dx$</p>
+<p><b>Преобразование Фурье</b> (при $l\to\infty$, $f$ абс. интегрируема):</p>
+$$F(\omega)=\int_{-\infty}^{+\infty}f(t)e^{-i\omega t}dt;\quad f(x)=\frac{1}{2\pi}\int_{-\infty}^{+\infty}F(\omega)e^{i\omega x}d\omega$$
+</div>
+
+<!-- ▌29 -->
+<div class="card">
+<div class="hd"><span class="n">29</span><span class="t">Обобщённые ряды Фурье по ортогональным системам функций</span></div>
+<p><b>Ортогональная система</b> $\{\varphi_n(x)\}$ на $[a,b]$:</p>
+$$\int_a^b\varphi_m(x)\,\varphi_n(x)\,dx=0\quad(m\neq n)$$
+<p><b>Обобщённый ряд Фурье:</b> $f(x)\sim\sum_{n=1}^\infty c_n\varphi_n(x)$, где:</p>
+$$c_n=\frac{\displaystyle\int_a^b f(x)\,\varphi_n(x)\,dx}{\displaystyle\int_a^b \varphi_n^2(x)\,dx}$$
+<div class="it"><b>Мин. свойство:</b> среди всех многочленов $\sum\alpha_k\varphi_k$ наименьшее СКО от $f$ — у того, чьи коэффициенты суть $c_n$.</div>
+<div class="it"><b>Неравенство Бесселя:</b> $\sum c_n^2\|\varphi_n\|^2\leq\int_a^b f^2\,dx$. При полной системе — равенство Парсеваля ($\leq\;\to\;=$).</div>
+<p><b>Многочлены Лежандра</b> (орт. на $[-1,1]$): $P_n(x)=\tfrac{1}{2^n n!}\tfrac{d^n}{dx^n}(x^2-1)^n$.</p>
+<p>$P_0=1$; $P_1=x$; $P_2=\tfrac{3x^2-1}{2}$; $P_3=\tfrac{5x^3-3x}{2}$.</p>
+</div>
+
+</div><!-- /page -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+renderMathInElement(document.body,{
+  delimiters:[
+    {left:'$$',right:'$$',display:true},
+    {left:'$',right:'$',display:false}
+  ],
+  throwOnError:false,
+  strict:false
+});
+</script>
+</body>
+</html>

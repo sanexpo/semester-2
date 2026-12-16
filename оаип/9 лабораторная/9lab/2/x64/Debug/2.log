@@ -1,0 +1,308 @@
+﻿Сборка начата 09.04.2026 20:19:26.
+Окружение на момент начала сборки:
+MSBuildLoadMicrosoftTargetsReadOnly = true
+
+Уровень детализации журнала: Diagnostic.20:19:26.355     1>Проект "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" в узле 2 (целевые объекты Build).
+20:19:26.355     1>Целевой объект "_CheckForInvalidConfigurationAndPlatform: (идентификатор целевого объекта TargetId:2)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "SetTelemetryEnvironmentVariables" зависит от него):
+20:19:26.355     1>Задача "Message" (Идентификатор задачи TaskId:2)
+                   Выполнение задачи "Message" завершено. (Идентификатор задачи TaskId:2)
+                   Задача "Message" (Идентификатор задачи TaskId:3)
+                   Выполнение задачи "Message" завершено. (Идентификатор задачи TaskId:3)
+20:19:26.355     1>Сборка целевого объекта "_CheckForInvalidConfigurationAndPlatform" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:2)
+20:19:26.355     1>Целевой объект "SetTelemetryEnvironmentVariables: (идентификатор целевого объекта TargetId:3)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.Cpp.DesignTime.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "Build" зависит от него):
+                   Задача "SetEnv" (Идентификатор задачи TaskId:4)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:4)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:5)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:5)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:6)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:6)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:7)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:7)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:8)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:8)
+20:19:26.355     1>Сборка целевого объекта "SetTelemetryEnvironmentVariables" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:3)
+20:19:26.355     1>Целевой объект "_PrepareForBuild: (идентификатор целевого объекта TargetId:4)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.BuildSteps.Targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "Build" зависит от него):
+20:19:26.355     1>Сборка целевого объекта "_PrepareForBuild" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:4)
+20:19:26.355     1>Целевой объект "_PrepareForReferenceResolution: (идентификатор целевого объекта TargetId:5)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+20:19:26.355     1>Сборка целевого объекта "_PrepareForReferenceResolution" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:5)
+20:19:26.355     1>Целевой объект "BeforeResolveReferences: (идентификатор целевого объекта TargetId:6)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+20:19:26.355     1>Сборка целевого объекта "BeforeResolveReferences" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:6)
+20:19:26.355     1>Целевой объект "IgnoreJavaScriptOutputAssembly: (идентификатор целевого объекта TargetId:7)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "AssignProjectConfiguration" зависит от него):
+20:19:26.355     1>Сборка целевого объекта "IgnoreJavaScriptOutputAssembly" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:7)
+20:19:26.355     1>Целевой объект "AssignProjectConfiguration: (идентификатор целевого объекта TargetId:8)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+                   Задача "AssignProjectConfiguration" (Идентификатор задачи TaskId:9)
+                   Выполнение задачи "AssignProjectConfiguration" завершено. (Идентификатор задачи TaskId:9)
+20:19:26.355     1>Сборка целевого объекта "AssignProjectConfiguration" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:8)
+20:19:26.355     1>Целевой объект "_SplitProjectReferencesByFileExistence: (идентификатор целевого объекта TargetId:9)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "PrepareProjectReferences" зависит от него):
+20:19:26.355     1>Сборка целевого объекта "_SplitProjectReferencesByFileExistence" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:9)
+20:19:26.355     1>Целевой объект "_AddOutputPathToGlobalPropertiesToRemove: (идентификатор целевого объекта TargetId:10)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_GetProjectReferenceTargetFrameworkProperties" зависит от него):
+20:19:26.355     1>Сборка целевого объекта "_AddOutputPathToGlobalPropertiesToRemove" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:10)
+20:19:26.355     1>Целевой объект "_GetProjectReferenceTargetFrameworkProperties: (идентификатор целевого объекта TargetId:11)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "PrepareProjectReferences" зависит от него):
+                   Задача "MSBuild" (Идентификатор задачи TaskId:10)
+                   Выполнение задачи "MSBuild" завершено. (Идентификатор задачи TaskId:10)
+                   Задача "SetRidAgnosticValueForProjects" (Идентификатор задачи TaskId:11)
+                   Выполнение задачи "SetRidAgnosticValueForProjects" завершено. (Идентификатор задачи TaskId:11)
+20:19:26.355     1>Сборка целевого объекта "_GetProjectReferenceTargetFrameworkProperties" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:11)
+20:19:26.355     1>Целевой объект "PrepareProjectReferences: (идентификатор целевого объекта TargetId:12)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ResolveProjectReferences" зависит от него):
+20:19:26.355     1>Сборка целевого объекта "PrepareProjectReferences" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:12)
+20:19:26.355     1>Целевой объект "ResolveProjectReferences: (идентификатор целевого объекта TargetId:13)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+20:19:26.355     1>Сборка целевого объекта "ResolveProjectReferences" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:13)
+20:19:26.355     1>Целевой объект "GetFrameworkPaths: (идентификатор целевого объекта TargetId:14)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ResolveAssemblyReferences" зависит от него):
+20:19:26.355     1>Сборка целевого объекта "GetFrameworkPaths" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:14)
+20:19:26.355     1>Целевой объект "GetReferenceAssemblyPaths: (идентификатор целевого объекта TargetId:15)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ResolveAssemblyReferences" зависит от него):
+20:19:26.355     1>Сборка целевого объекта "GetReferenceAssemblyPaths" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:15)
+20:19:26.355     1>Целевой объект "AddExternalIncludDirectoriesToPaths: (идентификатор целевого объекта TargetId:16)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.Cpp.Current.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "SetBuildDefaultEnvironmentVariables" зависит от него):
+20:19:26.355     1>Сборка целевого объекта "AddExternalIncludDirectoriesToPaths" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:16)
+20:19:26.355     1>Целевой объект "SetBuildDefaultEnvironmentVariables: (идентификатор целевого объекта TargetId:17)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.Cpp.Current.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "PrepareForBuild" зависит от него):
+                   Задача "SetEnv" (Идентификатор задачи TaskId:12)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:12)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:13)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:13)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:14)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:14)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:15)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:15)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:16)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:16)
+20:19:26.355     1>Сборка целевого объекта "SetBuildDefaultEnvironmentVariables" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:17)
+20:19:26.355     1>Целевой объект "GetResolvedWinMD: (идентификатор целевого объекта TargetId:18)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "PrepareForBuild" зависит от него):
+20:19:26.355     1>Сборка целевого объекта "GetResolvedWinMD" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:18)
+20:19:26.355     1>Целевой объект "_CheckWindowsSDKInstalled: (идентификатор целевого объекта TargetId:19)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.Cpp.WindowsSDK.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "PrepareForBuild" зависит от него):
+20:19:26.355     1>Сборка целевого объекта "_CheckWindowsSDKInstalled" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:19)
+20:19:26.355     1>Целевой объект "SetCABuildNativeEnvironmentVariables: (идентификатор целевого объекта TargetId:20)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VisualStudio\v18.0\CodeAnalysis\Microsoft.CodeAnalysis.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "PrepareForBuild" зависит от него):
+                   Задача "SetEnv" (Идентификатор задачи TaskId:17)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:17)
+20:19:26.355     1>Сборка целевого объекта "SetCABuildNativeEnvironmentVariables" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:20)
+20:19:26.355     1>Целевой объект "PrepareForBuild: (идентификатор целевого объекта TargetId:21)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ResolveAssemblyReferences" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:18)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:18)
+                   Задача "CheckVCToolsetVersion" (Идентификатор задачи TaskId:19)
+                   Выполнение задачи "CheckVCToolsetVersion" завершено. (Идентификатор задачи TaskId:19)
+                   Задача "VCMessage" (Идентификатор задачи TaskId:20)
+                   Выполнение задачи "VCMessage" завершено. (Идентификатор задачи TaskId:20)
+                   Задача "MakeDir" (Идентификатор задачи TaskId:21)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:21)
+20:19:26.377     1>Сборка целевого объекта "PrepareForBuild" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:21)
+20:19:26.377     1>Целевой объект "ResolveSDKReferences: (идентификатор целевого объекта TargetId:22)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ResolveAssemblyReferences" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "ResolveSDKReferences" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:22)
+20:19:26.377     1>Целевой объект "ExpandSDKReferences: (идентификатор целевого объекта TargetId:23)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ResolveAssemblyReferences" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "ExpandSDKReferences" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:23)
+20:19:26.377     1>Целевой объект "ResolveAssemblyReferences: (идентификатор целевого объекта TargetId:24)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "ResolveAssemblyReferences" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:24)
+20:19:26.377     1>Целевой объект "AfterResolveReferences: (идентификатор целевого объекта TargetId:25)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "AfterResolveReferences" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:25)
+20:19:26.377     1>Целевой объект "ResolveReferences: (идентификатор целевого объекта TargetId:26)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "Build" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "ResolveReferences" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:26)
+20:19:26.377     1>Целевой объект "InitializeBuildStatus: (идентификатор целевого объекта TargetId:27)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "Build" зависит от него):
+                   Задача "ReadLinesFromFile" (Идентификатор задачи TaskId:22)
+                   Выполнение задачи "ReadLinesFromFile" завершено. (Идентификатор задачи TaskId:22)
+                   Задача "WriteLinesToFile" (Идентификатор задачи TaskId:23)
+                   Выполнение задачи "WriteLinesToFile" завершено. (Идентификатор задачи TaskId:23)
+                   Задача "Touch" (Идентификатор задачи TaskId:24)
+                   Выполнение задачи "Touch" завершено. (Идентификатор задачи TaskId:24)
+20:19:26.377     1>Сборка целевого объекта "InitializeBuildStatus" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:27)
+20:19:26.377     1>Целевой объект "BuildGenerateSourcesTraverse: (идентификатор целевого объекта TargetId:28)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "BuildGenerateSources" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "BuildGenerateSourcesTraverse" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:28)
+20:19:26.377     1>Целевой объект "BeforeBuildGenerateSources: (идентификатор целевого объекта TargetId:29)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.BuildSteps.Targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "BeforeBuildGenerateSources" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:29)
+20:19:26.377     1>Целевой объект "PreBuildEvent: (идентификатор целевого объекта TargetId:30)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "PreBuildEvent" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:30)
+20:19:26.377     1>Целевой объект "_SelectedFiles: (идентификатор целевого объекта TargetId:31)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "SelectCustomBuild" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "_SelectedFiles" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:31)
+20:19:26.377     1>Целевой объект "SelectCustomBuild: (идентификатор целевого объекта TargetId:32)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "CustomBuild" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "SelectCustomBuild" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:32)
+20:19:26.377     1>Целевой объект "ComputeCustomBuildOutput: (идентификатор целевого объекта TargetId:33)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "CustomBuild" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:25)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:25)
+20:19:26.377     1>Сборка целевого объекта "ComputeCustomBuildOutput" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:33)
+20:19:26.377     1>Целевой объект "CustomBuild: (идентификатор целевого объекта TargetId:34)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+                   Задача "GetOutOfDateItems" (Идентификатор задачи TaskId:26)
+                   Выполнение задачи "GetOutOfDateItems" завершено. (Идентификатор задачи TaskId:26)
+                   Задача "GetOutOfDateItems" (Идентификатор задачи TaskId:27)
+                   Выполнение задачи "GetOutOfDateItems" завершено. (Идентификатор задачи TaskId:27)
+20:19:26.377     1>Сборка целевого объекта "CustomBuild" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:34)
+20:19:26.377     1>Целевой объект "CopyFileToFolders: (идентификатор целевого объекта TargetId:35)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+                   Задача "GetOutOfDateItems" (Идентификатор задачи TaskId:28)
+                   Выполнение задачи "GetOutOfDateItems" завершено. (Идентификатор задачи TaskId:28)
+20:19:26.377     1>Сборка целевого объекта "CopyFileToFolders" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:35)
+20:19:26.377     1>Целевой объект "_Xsd: (идентификатор целевого объекта TargetId:36)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "_Xsd" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:36)
+20:19:26.377     1>Целевой объект "MakeDirsForMidl: (идентификатор целевого объекта TargetId:37)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_Midl" зависит от него):
+                   Задача "Makedir" (Идентификатор задачи TaskId:29)
+                   Выполнение задачи "Makedir" завершено. (Идентификатор задачи TaskId:29)
+20:19:26.377     1>Сборка целевого объекта "MakeDirsForMidl" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:37)
+20:19:26.377     1>Целевой объект "ComputeMIDLGeneratedCompileInputs: (идентификатор целевого объекта TargetId:38)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_Midl" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "ComputeMIDLGeneratedCompileInputs" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:38)
+20:19:26.377     1>Целевой объект "AfterMidl: (идентификатор целевого объекта TargetId:39)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_Midl" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "AfterMidl" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:39)
+20:19:26.377     1>Целевой объект "_Midl: (идентификатор целевого объекта TargetId:40)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "_Midl" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:40)
+20:19:26.377     1>Целевой объект "AfterBuildGenerateSources: (идентификатор целевого объекта TargetId:41)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.BuildSteps.Targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "AfterBuildGenerateSources" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:41)
+20:19:26.377     1>Целевой объект "AfterBuildGenerateSourcesEvent: (идентификатор целевого объекта TargetId:42)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "AfterBuildGenerateSourcesEvent" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:42)
+20:19:26.377     1>Целевой объект "_BuildGenerateSourcesAction: (идентификатор целевого объекта TargetId:43)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "BuildGenerateSources" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "_BuildGenerateSourcesAction" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:43)
+20:19:26.377     1>Целевой объект "BuildGenerateSources: (идентификатор целевого объекта TargetId:44)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "Build" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "BuildGenerateSources" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:44)
+20:19:26.377     1>Целевой объект "BuildCompileTraverse: (идентификатор целевого объекта TargetId:45)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "BuildCompile" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "BuildCompileTraverse" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:45)
+20:19:26.377     1>Целевой объект "BeforeClCompile: (идентификатор целевого объекта TargetId:46)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_ClCompile" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "BeforeClCompile" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:46)
+20:19:26.377     1>Целевой объект "ComputeCLInputPDBName: (идентификатор целевого объекта TargetId:47)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_ClCompile" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "ComputeCLInputPDBName" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:47)
+20:19:26.377     1>Целевой объект "FindReferenceAssembliesForReferences: (идентификатор целевого объекта TargetId:48)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ComputeReferenceCLInput" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "FindReferenceAssembliesForReferences" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:48)
+20:19:26.377     1>Целевой объект "GetReferencedVCProjectsInfo: (идентификатор целевого объекта TargetId:49)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ComputeReferenceCLInput" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "GetReferencedVCProjectsInfo" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:49)
+20:19:26.377     1>Целевой объект "ComputeReferenceCLInput: (идентификатор целевого объекта TargetId:50)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_ClCompile" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "ComputeReferenceCLInput" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:50)
+20:19:26.377     1>Целевой объект "WarnCompileDuplicatedFilename: (идентификатор целевого объекта TargetId:51)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_ClCompile" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "WarnCompileDuplicatedFilename" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:51)
+20:19:26.377     1>Целевой объект "SetCppLanguageStandardCapabilities: (идентификатор целевого объекта TargetId:52)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ComputeStdModulesCompileInputs" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "SetCppLanguageStandardCapabilities" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:52)
+20:19:26.377     1>Целевой объект "ComputeStdModulesCompileInputs: (идентификатор целевого объекта TargetId:53)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_ClCompile" зависит от него):
+                   Задача "GetLibraryModuleSources" (Идентификатор задачи TaskId:30)
+                   Выполнение задачи "GetLibraryModuleSources" завершено. (Идентификатор задачи TaskId:30)
+20:19:26.377     1>Сборка целевого объекта "ComputeStdModulesCompileInputs" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:53)
+20:19:26.377     1>Целевой объект "FixupCLCompileOptions: (идентификатор целевого объекта TargetId:54)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_ClCompile" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "FixupCLCompileOptions" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:54)
+20:19:26.377     1>Целевой объект "MakeDirsForCl: (идентификатор целевого объекта TargetId:55)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "SetModuleDependencies" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:31)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:31)
+20:19:26.377     1>Сборка целевого объекта "MakeDirsForCl" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:55)
+20:19:26.377     1>Целевой объект "SetModuleDependencies: (идентификатор целевого объекта TargetId:56)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_ClCompile" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:32)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:32)
+                   Задача "SetModuleDependencies" (Идентификатор задачи TaskId:33)
+                   Выполнение задачи "SetModuleDependencies" завершено. (Идентификатор задачи TaskId:33)
+20:19:26.377     1>Сборка целевого объекта "SetModuleDependencies" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:56)
+20:19:26.377     1>Целевой объект "SelectClCompile: (идентификатор целевого объекта TargetId:57)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "ClCompile" зависит от него):
+20:19:26.377     1>Сборка целевого объекта "SelectClCompile" в проекте "2.vcxproj" завершена.: (идентификатор целевого объекта TargetId:57)
+20:19:26.377     1>Целевой объект "ClCompile: (идентификатор целевого объекта TargetId:58)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект "_ClCompile" зависит от него):
+                   Задача "CL" (Идентификатор задачи TaskId:34)
+                     C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++20 /permissive- /Fo"x64\Debug\\" /Fd"x64\Debug\vc145.pdb" /external:W3 /Gd /TP /FC /errorReport:prompt 2.cpp (Идентификатор задачи TaskId:34)
+                     2.cpp (Идентификатор задачи TaskId:34)
+20:19:26.783     1>E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(3,9): error C2065: stack: необъявленный идентификатор
+20:19:26.783     1>E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(3,17): error C2065: st: необъявленный идентификатор
+20:19:26.783     1>E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(4,6): error C2182: "push": недопустимое использование "void"
+20:19:26.783     1>E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(4,11): error C2065: stack: необъявленный идентификатор
+20:19:26.783     1>E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(4,19): error C2065: st: необъявленный идентификатор
+20:19:26.783     1>E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(4,23): error C2062: тип "int" не требуется
+20:19:26.783     1>E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(13,2): error C2064: результатом вычисления фрагмента не является функция, принимающая 2 аргументов
+20:19:26.783     1>E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(14,2): error C2064: результатом вычисления фрагмента не является функция, принимающая 2 аргументов
+20:19:26.783     1>E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(15,2): error C2064: результатом вычисления фрагмента не является функция, принимающая 1 аргументов
+20:19:26.783     1>E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(16,2): error C2064: результатом вычисления фрагмента не является функция, принимающая 1 аргументов
+20:19:26.783     1>E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(19,5): error C2365: pop: переопределение; предыдущим определением было "переменная данных"
+                         E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(3,5):
+                          см. объявление "pop"
+                      (Идентификатор задачи TaskId:34)
+20:19:26.783     1>E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(27,6): error C2365: push: переопределение; предыдущим определением было "переменная данных"
+                         E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(4,6):
+                          см. объявление "push"
+                      (Идентификатор задачи TaskId:34)
+                   Выполнение задачи "CL" завершено с ошибкой. (Идентификатор задачи TaskId:34)
+20:19:26.806     1>Сборка целевого объекта "ClCompile" в проекте "2.vcxproj" завершена с ошибкой.: (идентификатор целевого объекта TargetId:58)
+20:19:26.806     1>Сборка проекта "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" завершена (целевые объекты Build) с ошибкой.
+
+Итоги по проекту:
+      451 мс вызовов   1 E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj
+                451 мс вызовов   1 Build                                   
+
+Итоги по целям:
+        0 мс вызовов   1 _CheckForInvalidConfigurationAndPlatform
+        0 мс вызовов   1 SelectCustomBuild                       
+        0 мс вызовов   1 ComputeCustomBuildOutput                
+        0 мс вызовов   1 CustomBuild                             
+        0 мс вызовов   1 CopyFileToFolders                       
+        0 мс вызовов   1 _Xsd                                    
+        0 мс вызовов   1 MakeDirsForMidl                         
+        0 мс вызовов   1 ComputeMIDLGeneratedCompileInputs       
+        0 мс вызовов   1 AfterMidl                               
+        0 мс вызовов   1 _Midl                                   
+        0 мс вызовов   1 AfterBuildGenerateSources               
+        0 мс вызовов   1 AfterBuildGenerateSourcesEvent          
+        0 мс вызовов   1 _BuildGenerateSourcesAction             
+        0 мс вызовов   1 BuildGenerateSources                    
+        0 мс вызовов   1 BuildCompileTraverse                    
+        0 мс вызовов   1 BeforeClCompile                         
+        0 мс вызовов   1 ComputeCLInputPDBName                   
+        0 мс вызовов   1 FindReferenceAssembliesForReferences    
+        0 мс вызовов   1 GetReferencedVCProjectsInfo             
+        0 мс вызовов   1 ComputeReferenceCLInput                 
+        0 мс вызовов   1 WarnCompileDuplicatedFilename           
+        0 мс вызовов   1 SetCppLanguageStandardCapabilities      
+        0 мс вызовов   1 ComputeStdModulesCompileInputs          
+        0 мс вызовов   1 FixupCLCompileOptions                   
+        0 мс вызовов   1 MakeDirsForCl                           
+        0 мс вызовов   1 SetModuleDependencies                   
+        0 мс вызовов   1 _SelectedFiles                          
+        0 мс вызовов   1 SelectClCompile                         
+        0 мс вызовов   1 PreBuildEvent                           
+        0 мс вызовов   1 BuildGenerateSourcesTraverse            
+        0 мс вызовов   1 SetTelemetryEnvironmentVariables        
+        0 мс вызовов   1 _PrepareForBuild                        
+        0 мс вызовов   1 _PrepareForReferenceResolution          
+        0 мс вызовов   1 BeforeResolveReferences                 
+        0 мс вызовов   1 IgnoreJavaScriptOutputAssembly          
+        0 мс вызовов   1 AssignProjectConfiguration              
+        0 мс вызовов   1 _SplitProjectReferencesByFileExistence  
+        0 мс вызовов   1 _AddOutputPathToGlobalPropertiesToRemove
+        0 мс вызовов   1 _GetProjectReferenceTargetFrameworkProperties
+        0 мс вызовов   1 PrepareProjectReferences                
+        0 мс вызовов   1 ResolveProjectReferences                
+        0 мс вызовов   1 GetFrameworkPaths                       
+        0 мс вызовов   1 GetReferenceAssemblyPaths               
+        0 мс вызовов   1 AddExternalIncludDirectoriesToPaths     
+        0 мс вызовов   1 SetBuildDefaultEnvironmentVariables     
+        0 мс вызовов   1 GetResolvedWinMD                        
+        0 мс вызовов   1 _CheckWindowsSDKInstalled               
+        0 мс вызовов   1 SetCABuildNativeEnvironmentVariables    
+        0 мс вызовов   1 ResolveSDKReferences                    
+        0 мс вызовов   1 ExpandSDKReferences                     
+        0 мс вызовов   1 ResolveAssemblyReferences               
+        0 мс вызовов   1 AfterResolveReferences                  
+        0 мс вызовов   1 ResolveReferences                       
+        0 мс вызовов   1 InitializeBuildStatus                   
+        0 мс вызовов   1 BeforeBuildGenerateSources              
+       22 мс вызовов   1 PrepareForBuild                         
+      429 мс вызовов   1 ClCompile                               
+
+Итоги по задачам:
+        0 мс вызовов   2 Message                                 
+        0 мс вызовов  11 SetEnv                                  
+        0 мс вызовов   1 AssignProjectConfiguration              
+        0 мс вызовов   1 MSBuild                                 
+        0 мс вызовов   1 SetRidAgnosticValueForProjects          
+        0 мс вызовов   6 MakeDir                                 
+        0 мс вызовов   1 CheckVCToolsetVersion                   
+        0 мс вызовов   1 VCMessage                               
+        0 мс вызовов   1 ReadLinesFromFile                       
+        0 мс вызовов   1 WriteLinesToFile                        
+        0 мс вызовов   1 Touch                                   
+        0 мс вызовов   3 GetOutOfDateItems                       
+        0 мс вызовов   1 GetLibraryModuleSources                 
+        0 мс вызовов   1 SetModuleDependencies                   
+      429 мс вызовов   1 CL                                      
+
+Ошибка сборки.
+
+                   "E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.vcxproj" (целевой объект Build ) (1) ->
+                   (Целевой объект ClCompile) -> 
+                     E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(3,9): error C2065: stack: необъявленный идентификатор
+                     E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(3,17): error C2065: st: необъявленный идентификатор
+                     E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(4,6): error C2182: "push": недопустимое использование "void"
+                     E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(4,11): error C2065: stack: необъявленный идентификатор
+                     E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(4,19): error C2065: st: необъявленный идентификатор
+                     E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(4,23): error C2062: тип "int" не требуется
+                     E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(13,2): error C2064: результатом вычисления фрагмента не является функция, принимающая 2 аргументов
+                     E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(14,2): error C2064: результатом вычисления фрагмента не является функция, принимающая 2 аргументов
+                     E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(15,2): error C2064: результатом вычисления фрагмента не является функция, принимающая 1 аргументов
+                     E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(16,2): error C2064: результатом вычисления фрагмента не является функция, принимающая 1 аргументов
+                     E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(19,5): error C2365: pop: переопределение; предыдущим определением было "переменная данных"
+                     E:\пи\2 сем\оаип\9 лабораторная\9lab\2\2.cpp(27,6): error C2365: push: переопределение; предыдущим определением было "переменная данных"
+
+    Предупреждений: 0
+    Ошибок: 12
+
+Прошло времени 00:00:00.45
