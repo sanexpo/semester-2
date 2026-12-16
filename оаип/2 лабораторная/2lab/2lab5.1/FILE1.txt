@@ -1,0 +1,5 @@
+apple banana orange apple
+sun moon star
+hello world hello people
+cat dog mouse
+test test value data

@@ -1,0 +1,19 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="13.2/13.2.vcxproj" Id="7cce9806-64e2-4c1f-91d2-76445da87dad" />
+  <Project Path="2lab/2lab.vcxproj" Id="fe232eaf-be0a-46c9-b9f4-228a06454d9b" />
+  <Project Path="2lab1/2lab1.vcxproj" Id="cb7d41d7-b7e0-4212-a445-459314ffdff2" />
+  <Project Path="2lab2/2lab2.vcxproj" Id="5a5b89c0-8830-4e25-9e4e-ca207da98e1a" />
+  <Project Path="2lab3/2lab3.vcxproj" Id="4e84f105-9e9e-49fe-80d1-d3edd6885151" />
+  <Project Path="2lab4/2lab4.vcxproj" Id="01fe6a1d-7ed6-41ec-b0f2-d3e0c191efe2" />
+  <Project Path="2lab5.1/2lab5.1.vcxproj" Id="f6ca0ba5-394c-466c-8a61-6ed0716ca430" />
+  <Project Path="2lab5.2/2lab5.2.vcxproj" Id="cccc736c-ab7f-44f3-beda-27d52e7bdcc2" />
+  <Project Path="dop13.1/dop13.1.vcxproj" Id="1bc45288-71f8-4830-8fac-c2a2ad515ef9" />
+  <Project Path="dop15.1/dop15.1.vcxproj" Id="7aa1ab61-1999-42b7-8d3b-f4a721ba9a3d" />
+  <Project Path="dop15.2/dop15.2.vcxproj" Id="cd189b14-f1a6-477f-9822-eae34af1ac4a" />
+  <Project Path="dop7.1/dop7.1.vcxproj" Id="e909d8fa-77cd-49a7-97d6-792ab7037686" />
+  <Project Path="dop7.2/dop7.2.vcxproj" Id="ebd53834-9554-4144-8a52-2ba8febe9af0" />
+</Solution>

@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="1/1.vcxproj" Id="86b0ef04-6695-4926-b1ba-8f37ed8564c5" />
+  <Project Path="2/2.vcxproj" Id="9d07e5a4-65c8-4388-99da-5de053ba4c80" />
+  <Project Path="3/3.vcxproj" Id="eb1d40be-f347-48ab-96e6-8c21325ad2b1" />
+  <Project Path="4.12/4.12.vcxproj" Id="2dd64d2c-c3d8-4a4c-a475-ea5b0f48d5a2" />
+  <Project Path="4.16/4.16.vcxproj" Id="3d22bde3-9ef8-4639-80fa-541883a4d309" />
+  <Project Path="4.3/4.3.vcxproj" Id="f6910d57-3910-4057-b745-f17ab3412bea" />
+  <Project Path="4.4/4.4.vcxproj" Id="696c6a15-6ad7-46fd-91e8-660f34a551c1" />
+  <Project Path="task/task.vcxproj" Id="79224b71-943a-49dd-b90f-a7613b6542c1" />
+</Solution>
