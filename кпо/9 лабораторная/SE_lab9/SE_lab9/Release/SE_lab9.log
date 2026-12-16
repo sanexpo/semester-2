@@ -1,0 +1,27 @@
+﻿Сборка начата 04.05.2026 23:02:14.
+Уровень детализации журнала: Normal.     1>Проект "E:\пи\2 сем\кпо\9 лабораторная\SE_lab9\SE_lab9\SE_lab9.vcxproj" в узле 2 (целевые объекты Build).
+     1>ClCompile:
+         C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX86\x86\CL.exe /c /Zi /nologo /W3 /WX- /diagnostics:column /sdl /O2 /Oi /Oy- /GL /D WIN32 /D NDEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /MD /GS /Gy /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++20 /permissive- /Fo"Release\\" /Fd"Release\vc145.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt Varparm.cpp
+         Varparm.cpp
+     1>E:\пи\2 сем\кпо\9 лабораторная\SE_lab9\SE_lab9\Varparm.cpp(71,39): warning C4305: аргумент: усечение из "double" в "float"
+     1>E:\пи\2 сем\кпо\9 лабораторная\SE_lab9\SE_lab9\Varparm.cpp(72,38): warning C4305: аргумент: усечение из "double" в "float"
+       Link:
+         C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"E:\пи\2 сем\кпо\9 лабораторная\SE_lab9\Release\SE_lab9.exe" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:\пи\2 сем\кпо\9 лабораторная\SE_lab9\Release\SE_lab9.pdb" /SUBSYSTEM:CONSOLE /OPT:REF /OPT:ICF /LTCG:incremental /LTCGOUT:"Release\SE_lab9.iobj" /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"E:\пи\2 сем\кпо\9 лабораторная\SE_lab9\Release\SE_lab9.lib" /MACHINE:X86 /SAFESEH Release\Varparm.obj
+         Создание кода
+         Previous IPDB not found, fall back to full compilation.
+         All 16 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+         Создание кода завершено
+         SE_lab9.vcxproj -> E:\пи\2 сем\кпо\9 лабораторная\SE_lab9\Release\SE_lab9.exe
+     1>Сборка проекта "E:\пи\2 сем\кпо\9 лабораторная\SE_lab9\SE_lab9\SE_lab9.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+
+       "E:\пи\2 сем\кпо\9 лабораторная\SE_lab9\SE_lab9\SE_lab9.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект ClCompile) -> 
+         E:\пи\2 сем\кпо\9 лабораторная\SE_lab9\SE_lab9\Varparm.cpp(71,39): warning C4305: аргумент: усечение из "double" в "float"
+         E:\пи\2 сем\кпо\9 лабораторная\SE_lab9\SE_lab9\Varparm.cpp(72,38): warning C4305: аргумент: усечение из "double" в "float"
+
+    Предупреждений: 2
+    Ошибок: 0
+
+Прошло времени 00:00:02.53

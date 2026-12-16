@@ -1,0 +1,19 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="1 lab/1 lab.vcxproj" Id="92a910ec-bd50-427c-bbef-1819e124ecc3" />
+  <Project Path="1lab1/1lab1.vcxproj" Id="3b80ba94-0c67-494c-9ba8-1e473ec27d40" />
+  <Project Path="1lab2/1lab2.vcxproj" Id="ba0f3fe1-be88-4eb5-a0f1-000a9ea0f270" />
+  <Project Path="1lab3/1lab3.vcxproj" Id="9e2709da-df9d-45d1-bcbf-e28dc0bcb708" />
+  <Project Path="1lab4/1lab4.vcxproj" Id="0d504db1-617d-4d8d-b630-8e044d644f81" />
+  <Project Path="1lab5.1/1lab5.1.vcxproj" Id="39436861-86e7-48d1-985f-296cd884203d" />
+  <Project Path="1lab5.2/1lab5.2.vcxproj" Id="e8868214-7ce3-41f3-9872-91b049c76474" />
+  <Project Path="1labdoop11.1/1labdoop11.1.vcxproj" Id="2ca4168c-dff7-4c3d-a0f4-052ea8c8efc6" />
+  <Project Path="1labdoop11.2/1labdoop11.2.vcxproj" Id="5766794f-d681-4b73-9f0a-4fdff3f04ab9" />
+  <Project Path="1labdoop4.1/1labdoop4.1.vcxproj" Id="2db2d372-7a35-49db-b0b8-44bf1d9c647a" />
+  <Project Path="1labdoop4.2/1labdoop4.2.vcxproj" Id="b773bdc4-db60-4d7d-84cd-2f4a2d8b697d" />
+  <Project Path="1labdoop7.1/1labdoop7.1.vcxproj" Id="ddf02bf2-a0a3-4cc6-8c2e-54e12f38e1f6" />
+  <Project Path="1labdoop7.2/1labdoop7.2.vcxproj" Id="ded96367-476a-46a8-b498-19f91ce824cb" />
+</Solution>
