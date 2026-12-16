@@ -1,0 +1,124 @@
+﻿Сборка начата 20.03.2026 01:42:00.
+Окружение на момент начала сборки:
+MSBuildLoadMicrosoftTargetsReadOnly = true
+
+Уровень детализации журнала: Diagnostic.01:42:00.804     1>Проект "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" в узле 2 (целевые объекты Clean).
+01:42:00.804     1>Целевой объект "_CheckForInvalidConfigurationAndPlatform: (идентификатор целевого объекта TargetId:2)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "_PrepareForClean" зависит от него):
+01:42:00.806     1>Задача "Message" (Идентификатор задачи TaskId:2)
+                   Выполнение задачи "Message" завершено. (Идентификатор задачи TaskId:2)
+                   Задача "Message" (Идентификатор задачи TaskId:3)
+                   Выполнение задачи "Message" завершено. (Идентификатор задачи TaskId:3)
+01:42:00.806     1>Сборка целевого объекта "_CheckForInvalidConfigurationAndPlatform" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:2)
+01:42:00.806     1>Целевой объект "_PrepareForClean: (идентификатор целевого объекта TargetId:3)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.BuildSteps.Targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "Clean" зависит от него):
+                   Задача "Delete" (Идентификатор задачи TaskId:4)
+                   Выполнение задачи "Delete" завершено. (Идентификатор задачи TaskId:4)
+01:42:00.806     1>Сборка целевого объекта "_PrepareForClean" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:3)
+01:42:00.806     1>Целевой объект "BeforeClean: (идентификатор целевого объекта TargetId:4)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "Clean" зависит от него):
+01:42:00.806     1>Сборка целевого объекта "BeforeClean" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:4)
+01:42:00.806     1>Целевой объект "CoreClean: (идентификатор целевого объекта TargetId:5)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "Clean" зависит от него):
+                   Задача "Delete" (Идентификатор задачи TaskId:5)
+                   Выполнение задачи "Delete" завершено. (Идентификатор задачи TaskId:5)
+                   Задача "ReadLinesFromFile" (Идентификатор задачи TaskId:6)
+                   Выполнение задачи "ReadLinesFromFile" завершено. (Идентификатор задачи TaskId:6)
+                   Задача "FindUnderPath" (Идентификатор задачи TaskId:7)
+                   Выполнение задачи "FindUnderPath" завершено. (Идентификатор задачи TaskId:7)
+                   Задача "FindUnderPath" (Идентификатор задачи TaskId:8)
+                   Выполнение задачи "FindUnderPath" завершено. (Идентификатор задачи TaskId:8)
+                   Задача "Delete" (Идентификатор задачи TaskId:9)
+                   Выполнение задачи "Delete" завершено. (Идентификатор задачи TaskId:9)
+                   Задача "RemoveDuplicates" (Идентификатор задачи TaskId:10)
+                   Выполнение задачи "RemoveDuplicates" завершено. (Идентификатор задачи TaskId:10)
+                   Задача "MakeDir" (Идентификатор задачи TaskId:11)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:11)
+                   Задача "WriteLinesToFile" (Идентификатор задачи TaskId:12)
+                   Выполнение задачи "WriteLinesToFile" завершено. (Идентификатор задачи TaskId:12)
+01:42:00.806     1>Сборка целевого объекта "CoreClean" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:5)
+01:42:00.806     1>Целевой объект "IgnoreJavaScriptOutputAssembly: (идентификатор целевого объекта TargetId:6)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "AssignProjectConfiguration" зависит от него):
+01:42:00.806     1>Сборка целевого объекта "IgnoreJavaScriptOutputAssembly" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:6)
+01:42:00.806     1>Целевой объект "AssignProjectConfiguration: (идентификатор целевого объекта TargetId:7)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "PrepareProjectReferences" зависит от него):
+                   Задача "AssignProjectConfiguration" (Идентификатор задачи TaskId:13)
+                   Выполнение задачи "AssignProjectConfiguration" завершено. (Идентификатор задачи TaskId:13)
+01:42:00.806     1>Сборка целевого объекта "AssignProjectConfiguration" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:7)
+01:42:00.806     1>Целевой объект "_SplitProjectReferencesByFileExistence: (идентификатор целевого объекта TargetId:8)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "PrepareProjectReferences" зависит от него):
+01:42:00.812     1>Сборка целевого объекта "_SplitProjectReferencesByFileExistence" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:8)
+01:42:00.812     1>Целевой объект "_AddOutputPathToGlobalPropertiesToRemove: (идентификатор целевого объекта TargetId:9)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "_GetProjectReferenceTargetFrameworkProperties" зависит от него):
+01:42:00.812     1>Сборка целевого объекта "_AddOutputPathToGlobalPropertiesToRemove" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:9)
+01:42:00.812     1>Целевой объект "_GetProjectReferenceTargetFrameworkProperties: (идентификатор целевого объекта TargetId:10)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "PrepareProjectReferences" зависит от него):
+                   Задача "MSBuild" (Идентификатор задачи TaskId:14)
+                   Выполнение задачи "MSBuild" завершено. (Идентификатор задачи TaskId:14)
+                   Задача "SetRidAgnosticValueForProjects" (Идентификатор задачи TaskId:15)
+                   Выполнение задачи "SetRidAgnosticValueForProjects" завершено. (Идентификатор задачи TaskId:15)
+01:42:00.813     1>Сборка целевого объекта "_GetProjectReferenceTargetFrameworkProperties" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:10)
+01:42:00.813     1>Целевой объект "PrepareProjectReferences: (идентификатор целевого объекта TargetId:11)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "CleanReferencedProjects" зависит от него):
+01:42:00.813     1>Сборка целевого объекта "PrepareProjectReferences" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:11)
+01:42:00.813     1>Целевой объект "CleanReferencedProjects: (идентификатор целевого объекта TargetId:12)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "Clean" зависит от него):
+01:42:00.815     1>Сборка целевого объекта "CleanReferencedProjects" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:12)
+01:42:00.815     1>Целевой объект "CleanPublishFolder: (идентификатор целевого объекта TargetId:13)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "Clean" зависит от него):
+01:42:00.815     1>Сборка целевого объекта "CleanPublishFolder" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:13)
+01:42:00.815     1>Целевой объект "AfterClean: (идентификатор целевого объекта TargetId:14)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "Clean" зависит от него):
+01:42:00.815     1>Сборка целевого объекта "AfterClean" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:14)
+01:42:00.815     1>Целевой объект "BeforeCppClean: (идентификатор целевого объекта TargetId:15)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppClean.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "CppClean" зависит от него):
+01:42:00.815     1>Сборка целевого объекта "BeforeCppClean" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:15)
+01:42:00.815     1>Целевой объект "CoreCppClean: (идентификатор целевого объекта TargetId:16)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppClean.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "CppClean" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:16)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:16)
+                   Задача "CppClean" (Идентификатор задачи TaskId:17)
+                   Выполнение задачи "CppClean" завершено. (Идентификатор задачи TaskId:17)
+                   Задача "WriteLinesToFile" (Идентификатор задачи TaskId:18)
+                   Выполнение задачи "WriteLinesToFile" завершено. (Идентификатор задачи TaskId:18)
+01:42:00.849     1>Сборка целевого объекта "CoreCppClean" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:16)
+01:42:00.849     1>Целевой объект "AfterCppClean: (идентификатор целевого объекта TargetId:17)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppClean.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "CppClean" зависит от него):
+01:42:00.849     1>Сборка целевого объекта "AfterCppClean" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:17)
+01:42:00.849     1>Целевой объект "PGInstrumentedClean: (идентификатор целевого объекта TargetId:18)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppClean.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "CppClean" зависит от него):
+                   Задача "Delete" (Идентификатор задачи TaskId:19)
+                   Выполнение задачи "Delete" завершено. (Идентификатор задачи TaskId:19)
+01:42:00.849     1>Сборка целевого объекта "PGInstrumentedClean" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:18)
+01:42:00.849     1>Целевой объект "CppClean: (идентификатор целевого объекта TargetId:19)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppClean.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (целевой объект "Clean" зависит от него):
+01:42:00.849     1>Сборка целевого объекта "CppClean" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:19)
+01:42:00.849     1>Целевой объект "Clean: (идентификатор целевого объекта TargetId:20)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" (точка входа):
+01:42:00.849     1>Сборка целевого объекта "Clean" в проекте "App.cpp.vcxproj" завершена.: (идентификатор целевого объекта TargetId:20)
+01:42:00.857     1>Сборка проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj" завершена (целевые объекты Clean).
+
+Итоги по проекту:
+       53 мс вызовов   1 E:\пи\2 сем\оаип\5 лабораторная\5lab\App.cpp\App.cpp.vcxproj
+                 53 мс вызовов   1 Clean                                   
+
+Итоги по целям:
+        0 мс вызовов   1 PrepareProjectReferences                
+        0 мс вызовов   1 PGInstrumentedClean                     
+        0 мс вызовов   1 AfterCppClean                           
+        0 мс вызовов   1 BeforeCppClean                          
+        0 мс вызовов   1 AfterClean                              
+        0 мс вызовов   1 CleanPublishFolder                      
+        0 мс вызовов   1 CppClean                                
+        0 мс вызовов   1 Clean                                   
+        0 мс вызовов   1 AssignProjectConfiguration              
+        0 мс вызовов   1 IgnoreJavaScriptOutputAssembly          
+        0 мс вызовов   1 CoreClean                               
+        0 мс вызовов   1 BeforeClean                             
+        0 мс вызовов   1 _PrepareForClean                        
+        0 мс вызовов   1 _AddOutputPathToGlobalPropertiesToRemove
+        1 мс вызовов   1 _GetProjectReferenceTargetFrameworkProperties
+        2 мс вызовов   1 CleanReferencedProjects                 
+        2 мс вызовов   1 _CheckForInvalidConfigurationAndPlatform
+        5 мс вызовов   1 _SplitProjectReferencesByFileExistence  
+       34 мс вызовов   1 CoreCppClean                            
+
+Итоги по задачам:
+        0 мс вызовов   2 Message                                 
+        0 мс вызовов   4 Delete                                  
+        0 мс вызовов   1 ReadLinesFromFile                       
+        0 мс вызовов   2 FindUnderPath                           
+        0 мс вызовов   1 RemoveDuplicates                        
+        0 мс вызовов   2 MakeDir                                 
+        0 мс вызовов   1 AssignProjectConfiguration              
+        0 мс вызовов   1 MSBuild                                 
+        0 мс вызовов   1 SetRidAgnosticValueForProjects          
+       16 мс вызовов   2 WriteLinesToFile                        
+       19 мс вызовов   1 CppClean                                
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.05

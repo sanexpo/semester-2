@@ -1,0 +1,16 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="5lab/5lab.vcxproj" Id="0e62ded3-0fa3-4c08-a6fe-8266a3ec3f17" />
+  <Project Path="5lab12/5lab12.vcxproj" Id="1f754bd6-099b-4a8c-aae7-a27308e5168e" />
+  <Project Path="5lab12static/5lab12static.vcxproj" Id="569cf640-32f8-441a-a91e-2562586168db" />
+  <Project Path="5lab2/5lab2.vcxproj" Id="3b9b43db-8718-4eae-9f28-021fa8313f79" />
+  <Project Path="App/App.vcxproj" Id="e4223565-b6b5-4299-9dd0-d4d2c0b9d453" />
+  <Project Path="MathDLL/MathDLL.vcxproj" Id="6958f499-32ce-4971-b1e0-85ca66739e1b" />
+  <Project Path="MathLibDLL/MathLibDLL.vcxproj" Id="2d643b81-df4f-4272-9dd1-96af834255c3" />
+  <Project Path="MathLibrary/MathLibrary.vcxproj" Id="2512fdb6-af8a-4889-861d-00fb1eed944c" />
+  <Project Path="MathLibraryStatic/MathLibraryStatic.vcxproj" Id="06086ad4-8800-4f18-a913-7ea9339f646b" />
+  <Project Path="MathLibraryStaticCient/MathLibraryStaticCient.vcxproj" Id="80ec3965-1b24-4b69-b50c-4967969ef72b" />
+</Solution>

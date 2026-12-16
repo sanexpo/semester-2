@@ -1,0 +1,637 @@
+﻿Сборка начата 20.03.2026 01:44:36.
+Окружение на момент начала сборки:
+MSBuildLoadMicrosoftTargetsReadOnly = true
+
+Уровень детализации журнала: Diagnostic.01:44:36.710     1>Проект "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" в узле 2 (целевые объекты Rebuild).
+01:44:36.710     1>Целевой объект "_CheckForInvalidConfigurationAndPlatform: (идентификатор целевого объекта TargetId:73)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "SetTelemetryEnvironmentVariables" зависит от него):
+01:44:36.710     1>Задача "Message" (Идентификатор задачи TaskId:49)
+                   Выполнение задачи "Message" завершено. (Идентификатор задачи TaskId:49)
+                   Задача "Message" (Идентификатор задачи TaskId:50)
+                   Выполнение задачи "Message" завершено. (Идентификатор задачи TaskId:50)
+01:44:36.711     1>Сборка целевого объекта "_CheckForInvalidConfigurationAndPlatform" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:73)
+01:44:36.711     1>Целевой объект "SetTelemetryEnvironmentVariables: (идентификатор целевого объекта TargetId:74)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.Cpp.DesignTime.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Rebuild" зависит от него):
+                   Задача "SetEnv" (Идентификатор задачи TaskId:51)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:51)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:52)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:52)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:53)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:53)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:54)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:54)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:55)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:55)
+01:44:36.712     1>Сборка целевого объекта "SetTelemetryEnvironmentVariables" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:74)
+01:44:36.712     1>Целевой объект "_PrepareForRebuild: (идентификатор целевого объекта TargetId:75)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.BuildSteps.Targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Rebuild" зависит от него):
+01:44:36.713     1>Сборка целевого объекта "_PrepareForRebuild" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:75)
+01:44:36.713     1>Целевой объект "BeforeRebuild: (идентификатор целевого объекта TargetId:76)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Rebuild" зависит от него):
+01:44:36.713     1>Сборка целевого объекта "BeforeRebuild" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:76)
+01:44:36.713     1>Целевой объект "_PrepareForClean: (идентификатор целевого объекта TargetId:77)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.BuildSteps.Targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Clean" зависит от него):
+                   Задача "Delete" (Идентификатор задачи TaskId:56)
+                   Выполнение задачи "Delete" завершено. (Идентификатор задачи TaskId:56)
+01:44:36.713     1>Сборка целевого объекта "_PrepareForClean" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:77)
+01:44:36.713     1>Целевой объект "BeforeClean: (идентификатор целевого объекта TargetId:78)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Clean" зависит от него):
+01:44:36.713     1>Сборка целевого объекта "BeforeClean" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:78)
+01:44:36.714     1>Целевой объект "CoreClean: (идентификатор целевого объекта TargetId:79)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Clean" зависит от него):
+                   Задача "Delete" (Идентификатор задачи TaskId:57)
+                   Выполнение задачи "Delete" завершено. (Идентификатор задачи TaskId:57)
+                   Задача "ReadLinesFromFile" (Идентификатор задачи TaskId:58)
+                   Выполнение задачи "ReadLinesFromFile" завершено. (Идентификатор задачи TaskId:58)
+                   Задача "FindUnderPath" (Идентификатор задачи TaskId:59)
+                   Выполнение задачи "FindUnderPath" завершено. (Идентификатор задачи TaskId:59)
+                   Задача "FindUnderPath" (Идентификатор задачи TaskId:60)
+                   Выполнение задачи "FindUnderPath" завершено. (Идентификатор задачи TaskId:60)
+                   Задача "Delete" (Идентификатор задачи TaskId:61)
+                   Выполнение задачи "Delete" завершено. (Идентификатор задачи TaskId:61)
+                   Задача "RemoveDuplicates" (Идентификатор задачи TaskId:62)
+                   Выполнение задачи "RemoveDuplicates" завершено. (Идентификатор задачи TaskId:62)
+                   Задача "MakeDir" (Идентификатор задачи TaskId:63)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:63)
+                   Задача "WriteLinesToFile" (Идентификатор задачи TaskId:64)
+                   Выполнение задачи "WriteLinesToFile" завершено. (Идентификатор задачи TaskId:64)
+01:44:36.718     1>Сборка целевого объекта "CoreClean" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:79)
+01:44:36.718     1>Целевой объект "IgnoreJavaScriptOutputAssembly: (идентификатор целевого объекта TargetId:80)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "AssignProjectConfiguration" зависит от него):
+01:44:36.718     1>Сборка целевого объекта "IgnoreJavaScriptOutputAssembly" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:80)
+01:44:36.718     1>Целевой объект "AssignProjectConfiguration: (идентификатор целевого объекта TargetId:81)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "PrepareProjectReferences" зависит от него):
+                   Задача "AssignProjectConfiguration" (Идентификатор задачи TaskId:65)
+                   Выполнение задачи "AssignProjectConfiguration" завершено. (Идентификатор задачи TaskId:65)
+01:44:36.719     1>Сборка целевого объекта "AssignProjectConfiguration" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:81)
+01:44:36.719     1>Целевой объект "_SplitProjectReferencesByFileExistence: (идентификатор целевого объекта TargetId:82)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "PrepareProjectReferences" зависит от него):
+01:44:36.719     1>Сборка целевого объекта "_SplitProjectReferencesByFileExistence" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:82)
+01:44:36.719     1>Целевой объект "_AddOutputPathToGlobalPropertiesToRemove: (идентификатор целевого объекта TargetId:83)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_GetProjectReferenceTargetFrameworkProperties" зависит от него):
+01:44:36.719     1>Сборка целевого объекта "_AddOutputPathToGlobalPropertiesToRemove" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:83)
+01:44:36.719     1>Целевой объект "_GetProjectReferenceTargetFrameworkProperties: (идентификатор целевого объекта TargetId:84)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "PrepareProjectReferences" зависит от него):
+                   Задача "MSBuild" (Идентификатор задачи TaskId:66)
+                   Выполнение задачи "MSBuild" завершено. (Идентификатор задачи TaskId:66)
+                   Задача "SetRidAgnosticValueForProjects" (Идентификатор задачи TaskId:67)
+                   Выполнение задачи "SetRidAgnosticValueForProjects" завершено. (Идентификатор задачи TaskId:67)
+01:44:36.720     1>Сборка целевого объекта "_GetProjectReferenceTargetFrameworkProperties" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:84)
+01:44:36.720     1>Целевой объект "PrepareProjectReferences: (идентификатор целевого объекта TargetId:85)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "CleanReferencedProjects" зависит от него):
+01:44:36.720     1>Сборка целевого объекта "PrepareProjectReferences" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:85)
+01:44:36.720     1>Целевой объект "CleanReferencedProjects: (идентификатор целевого объекта TargetId:86)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Clean" зависит от него):
+01:44:36.720     1>Сборка целевого объекта "CleanReferencedProjects" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:86)
+01:44:36.720     1>Целевой объект "CleanPublishFolder: (идентификатор целевого объекта TargetId:87)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Clean" зависит от него):
+01:44:36.720     1>Сборка целевого объекта "CleanPublishFolder" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:87)
+01:44:36.720     1>Целевой объект "AfterClean: (идентификатор целевого объекта TargetId:88)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Clean" зависит от него):
+01:44:36.720     1>Сборка целевого объекта "AfterClean" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:88)
+01:44:36.720     1>Целевой объект "BeforeCppClean: (идентификатор целевого объекта TargetId:89)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppClean.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "CppClean" зависит от него):
+01:44:36.720     1>Сборка целевого объекта "BeforeCppClean" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:89)
+01:44:36.720     1>Целевой объект "CoreCppClean: (идентификатор целевого объекта TargetId:90)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppClean.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "CppClean" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:68)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:68)
+                   Задача "CppClean" (Идентификатор задачи TaskId:69)
+                   Выполнение задачи "CppClean" завершено. (Идентификатор задачи TaskId:69)
+                   Задача "WriteLinesToFile" (Идентификатор задачи TaskId:70)
+                   Выполнение задачи "WriteLinesToFile" завершено. (Идентификатор задачи TaskId:70)
+01:44:36.751     1>Сборка целевого объекта "CoreCppClean" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:90)
+01:44:36.751     1>Целевой объект "AfterCppClean: (идентификатор целевого объекта TargetId:91)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppClean.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "CppClean" зависит от него):
+01:44:36.751     1>Сборка целевого объекта "AfterCppClean" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:91)
+01:44:36.751     1>Целевой объект "PGInstrumentedClean: (идентификатор целевого объекта TargetId:92)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppClean.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "CppClean" зависит от него):
+                   Задача "Delete" (Идентификатор задачи TaskId:71)
+                   Выполнение задачи "Delete" завершено. (Идентификатор задачи TaskId:71)
+01:44:36.751     1>Сборка целевого объекта "PGInstrumentedClean" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:92)
+01:44:36.751     1>Целевой объект "CppClean: (идентификатор целевого объекта TargetId:93)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppClean.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Clean" зависит от него):
+01:44:36.751     1>Сборка целевого объекта "CppClean" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:93)
+01:44:36.751     1>Целевой объект "Clean: (идентификатор целевого объекта TargetId:94)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Rebuild" зависит от него):
+01:44:36.751     1>Сборка целевого объекта "Clean" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:94)
+01:44:36.751     1>Целевой объект "_PrepareForBuild: (идентификатор целевого объекта TargetId:95)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.BuildSteps.Targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Build" зависит от него):
+01:44:36.751     1>Сборка целевого объекта "_PrepareForBuild" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:95)
+01:44:36.751     1>Целевой объект "_PrepareForReferenceResolution: (идентификатор целевого объекта TargetId:96)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+01:44:36.752     1>Сборка целевого объекта "_PrepareForReferenceResolution" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:96)
+01:44:36.752     1>Целевой объект "BeforeResolveReferences: (идентификатор целевого объекта TargetId:97)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+01:44:36.752     1>Сборка целевого объекта "BeforeResolveReferences" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:97)
+01:44:36.752     1>Целевой объект "ResolveProjectReferences: (идентификатор целевого объекта TargetId:98)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+01:44:36.752     1>Сборка целевого объекта "ResolveProjectReferences" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:98)
+01:44:36.752     1>Целевой объект "GetFrameworkPaths: (идентификатор целевого объекта TargetId:99)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ResolveAssemblyReferences" зависит от него):
+01:44:36.752     1>Сборка целевого объекта "GetFrameworkPaths" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:99)
+01:44:36.752     1>Целевой объект "GetReferenceAssemblyPaths: (идентификатор целевого объекта TargetId:100)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ResolveAssemblyReferences" зависит от него):
+01:44:36.752     1>Сборка целевого объекта "GetReferenceAssemblyPaths" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:100)
+01:44:36.752     1>Целевой объект "AddExternalIncludDirectoriesToPaths: (идентификатор целевого объекта TargetId:101)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.Cpp.Current.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "SetBuildDefaultEnvironmentVariables" зависит от него):
+01:44:36.753     1>Сборка целевого объекта "AddExternalIncludDirectoriesToPaths" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:101)
+01:44:36.753     1>Целевой объект "SetBuildDefaultEnvironmentVariables: (идентификатор целевого объекта TargetId:102)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.Cpp.Current.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "PrepareForBuild" зависит от него):
+                   Задача "SetEnv" (Идентификатор задачи TaskId:72)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:72)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:73)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:73)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:74)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:74)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:75)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:75)
+                   Задача "SetEnv" (Идентификатор задачи TaskId:76)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:76)
+01:44:36.753     1>Сборка целевого объекта "SetBuildDefaultEnvironmentVariables" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:102)
+01:44:36.753     1>Целевой объект "GetResolvedWinMD: (идентификатор целевого объекта TargetId:103)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "PrepareForBuild" зависит от него):
+01:44:36.754     1>Сборка целевого объекта "GetResolvedWinMD" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:103)
+01:44:36.754     1>Целевой объект "_CheckWindowsSDKInstalled: (идентификатор целевого объекта TargetId:104)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.Cpp.WindowsSDK.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "PrepareForBuild" зависит от него):
+01:44:36.754     1>Сборка целевого объекта "_CheckWindowsSDKInstalled" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:104)
+01:44:36.754     1>Целевой объект "SetCABuildNativeEnvironmentVariables: (идентификатор целевого объекта TargetId:105)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VisualStudio\v18.0\CodeAnalysis\Microsoft.CodeAnalysis.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "PrepareForBuild" зависит от него):
+                   Задача "SetEnv" (Идентификатор задачи TaskId:77)
+                   Выполнение задачи "SetEnv" завершено. (Идентификатор задачи TaskId:77)
+01:44:36.754     1>Сборка целевого объекта "SetCABuildNativeEnvironmentVariables" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:105)
+01:44:36.754     1>Целевой объект "PrepareForBuild: (идентификатор целевого объекта TargetId:106)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ResolveAssemblyReferences" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:78)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:78)
+                   Задача "CheckVCToolsetVersion" (Идентификатор задачи TaskId:79)
+                   Выполнение задачи "CheckVCToolsetVersion" завершено. (Идентификатор задачи TaskId:79)
+                   Задача "VCMessage" (Идентификатор задачи TaskId:80)
+                   Выполнение задачи "VCMessage" завершено. (Идентификатор задачи TaskId:80)
+                   Задача "MakeDir" (Идентификатор задачи TaskId:81)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:81)
+01:44:36.760     1>Сборка целевого объекта "PrepareForBuild" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:106)
+01:44:36.760     1>Целевой объект "ResolveSDKReferences: (идентификатор целевого объекта TargetId:107)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ResolveAssemblyReferences" зависит от него):
+01:44:36.760     1>Сборка целевого объекта "ResolveSDKReferences" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:107)
+01:44:36.760     1>Целевой объект "ExpandSDKReferences: (идентификатор целевого объекта TargetId:108)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ResolveAssemblyReferences" зависит от него):
+01:44:36.760     1>Сборка целевого объекта "ExpandSDKReferences" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:108)
+01:44:36.761     1>Целевой объект "ResolveAssemblyReferences: (идентификатор целевого объекта TargetId:109)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+01:44:36.761     1>Сборка целевого объекта "ResolveAssemblyReferences" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:109)
+01:44:36.761     1>Целевой объект "AfterResolveReferences: (идентификатор целевого объекта TargetId:110)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ResolveReferences" зависит от него):
+01:44:36.761     1>Сборка целевого объекта "AfterResolveReferences" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:110)
+01:44:36.761     1>Целевой объект "ResolveReferences: (идентификатор целевого объекта TargetId:111)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Build" зависит от него):
+01:44:36.761     1>Сборка целевого объекта "ResolveReferences" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:111)
+01:44:36.761     1>Целевой объект "InitializeBuildStatus: (идентификатор целевого объекта TargetId:112)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Build" зависит от него):
+                   Задача "ReadLinesFromFile" (Идентификатор задачи TaskId:82)
+                   Выполнение задачи "ReadLinesFromFile" завершено. (Идентификатор задачи TaskId:82)
+                   Задача "WriteLinesToFile" (Идентификатор задачи TaskId:83)
+                   Выполнение задачи "WriteLinesToFile" завершено. (Идентификатор задачи TaskId:83)
+                   Задача "Touch" (Идентификатор задачи TaskId:84)
+                   Выполнение задачи "Touch" завершено. (Идентификатор задачи TaskId:84)
+01:44:36.763     1>Сборка целевого объекта "InitializeBuildStatus" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:112)
+01:44:36.763     1>Целевой объект "BuildGenerateSourcesTraverse: (идентификатор целевого объекта TargetId:113)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "BuildGenerateSources" зависит от него):
+01:44:36.763     1>Сборка целевого объекта "BuildGenerateSourcesTraverse" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:113)
+01:44:36.763     1>Целевой объект "BeforeBuildGenerateSources: (идентификатор целевого объекта TargetId:114)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.BuildSteps.Targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+01:44:36.763     1>Сборка целевого объекта "BeforeBuildGenerateSources" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:114)
+01:44:36.763     1>Целевой объект "PreBuildEvent: (идентификатор целевого объекта TargetId:115)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+01:44:36.764     1>Сборка целевого объекта "PreBuildEvent" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:115)
+01:44:36.764     1>Целевой объект "_SelectedFiles: (идентификатор целевого объекта TargetId:116)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "SelectCustomBuild" зависит от него):
+01:44:36.764     1>Сборка целевого объекта "_SelectedFiles" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:116)
+01:44:36.764     1>Целевой объект "SelectCustomBuild: (идентификатор целевого объекта TargetId:117)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "CustomBuild" зависит от него):
+01:44:36.764     1>Сборка целевого объекта "SelectCustomBuild" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:117)
+01:44:36.764     1>Целевой объект "ComputeCustomBuildOutput: (идентификатор целевого объекта TargetId:118)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "CustomBuild" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:85)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:85)
+01:44:36.764     1>Сборка целевого объекта "ComputeCustomBuildOutput" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:118)
+01:44:36.764     1>Целевой объект "CustomBuild: (идентификатор целевого объекта TargetId:119)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+                   Задача "GetOutOfDateItems" (Идентификатор задачи TaskId:86)
+                   Выполнение задачи "GetOutOfDateItems" завершено. (Идентификатор задачи TaskId:86)
+                   Задача "GetOutOfDateItems" (Идентификатор задачи TaskId:87)
+                   Выполнение задачи "GetOutOfDateItems" завершено. (Идентификатор задачи TaskId:87)
+01:44:36.765     1>Сборка целевого объекта "CustomBuild" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:119)
+01:44:36.765     1>Целевой объект "CopyFileToFolders: (идентификатор целевого объекта TargetId:120)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+                   Задача "GetOutOfDateItems" (Идентификатор задачи TaskId:88)
+                   Выполнение задачи "GetOutOfDateItems" завершено. (Идентификатор задачи TaskId:88)
+01:44:36.765     1>Сборка целевого объекта "CopyFileToFolders" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:120)
+01:44:36.765     1>Целевой объект "_Xsd: (идентификатор целевого объекта TargetId:121)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+01:44:36.765     1>Сборка целевого объекта "_Xsd" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:121)
+01:44:36.765     1>Целевой объект "MakeDirsForMidl: (идентификатор целевого объекта TargetId:122)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Midl" зависит от него):
+                   Задача "Makedir" (Идентификатор задачи TaskId:89)
+                   Выполнение задачи "Makedir" завершено. (Идентификатор задачи TaskId:89)
+01:44:36.766     1>Сборка целевого объекта "MakeDirsForMidl" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:122)
+01:44:36.766     1>Целевой объект "ComputeMIDLGeneratedCompileInputs: (идентификатор целевого объекта TargetId:123)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Midl" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "ComputeMIDLGeneratedCompileInputs" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:123)
+01:44:36.766     1>Целевой объект "AfterMidl: (идентификатор целевого объекта TargetId:124)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Midl" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "AfterMidl" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:124)
+01:44:36.766     1>Целевой объект "_Midl: (идентификатор целевого объекта TargetId:125)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "_Midl" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:125)
+01:44:36.766     1>Целевой объект "AfterBuildGenerateSources: (идентификатор целевого объекта TargetId:126)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.BuildSteps.Targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "AfterBuildGenerateSources" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:126)
+01:44:36.766     1>Целевой объект "AfterBuildGenerateSourcesEvent: (идентификатор целевого объекта TargetId:127)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildGenerateSourcesAction" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "AfterBuildGenerateSourcesEvent" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:127)
+01:44:36.766     1>Целевой объект "_BuildGenerateSourcesAction: (идентификатор целевого объекта TargetId:128)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "BuildGenerateSources" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "_BuildGenerateSourcesAction" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:128)
+01:44:36.766     1>Целевой объект "BuildGenerateSources: (идентификатор целевого объекта TargetId:129)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Build" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "BuildGenerateSources" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:129)
+01:44:36.766     1>Целевой объект "BuildCompileTraverse: (идентификатор целевого объекта TargetId:130)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "BuildCompile" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "BuildCompileTraverse" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:130)
+01:44:36.766     1>Целевой объект "BeforeClCompile: (идентификатор целевого объекта TargetId:131)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_ClCompile" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "BeforeClCompile" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:131)
+01:44:36.766     1>Целевой объект "ComputeCLInputPDBName: (идентификатор целевого объекта TargetId:132)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_ClCompile" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "ComputeCLInputPDBName" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:132)
+01:44:36.766     1>Целевой объект "FindReferenceAssembliesForReferences: (идентификатор целевого объекта TargetId:133)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ComputeReferenceCLInput" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "FindReferenceAssembliesForReferences" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:133)
+01:44:36.766     1>Целевой объект "GetReferencedVCProjectsInfo: (идентификатор целевого объекта TargetId:134)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ComputeReferenceCLInput" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "GetReferencedVCProjectsInfo" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:134)
+01:44:36.766     1>Целевой объект "ComputeReferenceCLInput: (идентификатор целевого объекта TargetId:135)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_ClCompile" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "ComputeReferenceCLInput" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:135)
+01:44:36.766     1>Целевой объект "WarnCompileDuplicatedFilename: (идентификатор целевого объекта TargetId:136)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_ClCompile" зависит от него):
+01:44:36.766     1>Сборка целевого объекта "WarnCompileDuplicatedFilename" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:136)
+01:44:36.766     1>Целевой объект "SetCppLanguageStandardCapabilities: (идентификатор целевого объекта TargetId:137)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ComputeStdModulesCompileInputs" зависит от него):
+01:44:36.767     1>Сборка целевого объекта "SetCppLanguageStandardCapabilities" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:137)
+01:44:36.767     1>Целевой объект "ComputeStdModulesCompileInputs: (идентификатор целевого объекта TargetId:138)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_ClCompile" зависит от него):
+                   Задача "GetLibraryModuleSources" (Идентификатор задачи TaskId:90)
+                   Выполнение задачи "GetLibraryModuleSources" завершено. (Идентификатор задачи TaskId:90)
+01:44:36.768     1>Сборка целевого объекта "ComputeStdModulesCompileInputs" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:138)
+01:44:36.768     1>Целевой объект "FixupCLCompileOptions: (идентификатор целевого объекта TargetId:139)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_ClCompile" зависит от него):
+01:44:36.778     1>Сборка целевого объекта "FixupCLCompileOptions" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:139)
+01:44:36.778     1>Целевой объект "MakeDirsForCl: (идентификатор целевого объекта TargetId:140)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "SetModuleDependencies" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:91)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:91)
+01:44:36.779     1>Сборка целевого объекта "MakeDirsForCl" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:140)
+01:44:36.779     1>Целевой объект "SetModuleDependencies: (идентификатор целевого объекта TargetId:141)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_ClCompile" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:92)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:92)
+                   Задача "SetModuleDependencies" (Идентификатор задачи TaskId:93)
+                   Выполнение задачи "SetModuleDependencies" завершено. (Идентификатор задачи TaskId:93)
+01:44:36.781     1>Сборка целевого объекта "SetModuleDependencies" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:141)
+01:44:36.781     1>Целевой объект "SelectClCompile: (идентификатор целевого объекта TargetId:142)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ClCompile" зависит от него):
+01:44:36.781     1>Сборка целевого объекта "SelectClCompile" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:142)
+01:44:36.781     1>Целевой объект "ClCompile: (идентификатор целевого объекта TargetId:143)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_ClCompile" зависит от него):
+                   Задача "Delete" (Идентификатор задачи TaskId:94)
+                   Выполнение задачи "Delete" завершено. (Идентификатор задачи TaskId:94)
+                   Задача "CL" (Идентификатор задачи TaskId:95)
+                     C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /D _DEBUG /D MATHLIBDLL_EXPORTS /D BUILDING_MATHLIB_DLL /D _WINDOWS /D _USRDLL /D _WINDLL /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++20 /permissive- /Yc"pch.h" /Fp"x64\Debug\MathLibDLL.pch" /Fo"x64\Debug\\" /Fd"x64\Debug\vc145.pdb" /external:W3 /Gd /TP /FC /errorReport:prompt pch.cpp (Идентификатор задачи TaskId:95)
+                     pch.cpp (Идентификатор задачи TaskId:95)
+                   Выполнение задачи "CL" завершено. (Идентификатор задачи TaskId:95)
+                   Задача "CL" (Идентификатор задачи TaskId:143)
+                     C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /D _DEBUG /D MATHLIBDLL_EXPORTS /D BUILDING_MATHLIB_DLL /D _WINDOWS /D _USRDLL /D _WINDLL /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++20 /permissive- /Yu"pch.h" /Fp"x64\Debug\MathLibDLL.pch" /Fo"x64\Debug\\" /Fd"x64\Debug\vc145.pdb" /external:W3 /Gd /TP /FC /errorReport:prompt dllmain.cpp mathlibdll.cpp (Идентификатор задачи TaskId:143)
+                     dllmain.cpp (Идентификатор задачи TaskId:143)
+                     mathlibdll.cpp (Идентификатор задачи TaskId:143)
+                     Создание кода... (Идентификатор задачи TaskId:143)
+                   Выполнение задачи "CL" завершено. (Идентификатор задачи TaskId:143)
+01:44:38.113     1>Сборка целевого объекта "ClCompile" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:143)
+01:44:38.113     1>Целевой объект "AfterClCompile: (идентификатор целевого объекта TargetId:215)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_ClCompile" зависит от него):
+01:44:38.113     1>Сборка целевого объекта "AfterClCompile" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:215)
+01:44:38.113     1>Целевой объект "_ClCompile: (идентификатор целевого объекта TargetId:216)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildCompileAction" зависит от него):
+01:44:38.113     1>Сборка целевого объекта "_ClCompile" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:216)
+01:44:38.113     1>Целевой объект "BeforeResourceCompile: (идентификатор целевого объекта TargetId:217)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_ResourceCompile" зависит от него):
+01:44:38.113     1>Сборка целевого объекта "BeforeResourceCompile" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:217)
+01:44:38.113     1>Целевой объект "MakeDirsForResourceCompile: (идентификатор целевого объекта TargetId:218)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_ResourceCompile" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:145)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:145)
+01:44:38.115     1>Сборка целевого объекта "MakeDirsForResourceCompile" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:218)
+01:44:38.115     1>Целевой объект "AfterResourceCompile: (идентификатор целевого объекта TargetId:219)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_ResourceCompile" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "AfterResourceCompile" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:219)
+01:44:38.115     1>Целевой объект "_ResourceCompile: (идентификатор целевого объекта TargetId:220)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildCompileAction" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "_ResourceCompile" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:220)
+01:44:38.115     1>Целевой объект "AfterBuildCompileEvent: (идентификатор целевого объекта TargetId:221)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildCompileAction" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "AfterBuildCompileEvent" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:221)
+01:44:38.115     1>Целевой объект "_BuildCompileAction: (идентификатор целевого объекта TargetId:222)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "BuildCompile" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "_BuildCompileAction" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:222)
+01:44:38.115     1>Целевой объект "BuildCompile: (идентификатор целевого объекта TargetId:223)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Build" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "BuildCompile" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:223)
+01:44:38.115     1>Целевой объект "BuildLinkTraverse: (идентификатор целевого объекта TargetId:224)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "BuildLink" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "BuildLinkTraverse" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:224)
+01:44:38.115     1>Целевой объект "ComputeLegacyManifestEmbedding: (идентификатор целевого объекта TargetId:225)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildLinkAction" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "ComputeLegacyManifestEmbedding" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:225)
+01:44:38.115     1>Целевой объект "BeforeLink: (идентификатор целевого объекта TargetId:226)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Link" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "BeforeLink" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:226)
+01:44:38.115     1>Целевой объект "ComputeRCOutputs: (идентификатор целевого объекта TargetId:227)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ComputeRCGeneratedLinkInputs" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "ComputeRCOutputs" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:227)
+01:44:38.115     1>Целевой объект "ComputeRCGeneratedLinkInputs: (идентификатор целевого объекта TargetId:228)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Link" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "ComputeRCGeneratedLinkInputs" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:228)
+01:44:38.115     1>Целевой объект "ComputeManifestGeneratedLinkerInputs: (идентификатор целевого объекта TargetId:229)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Link" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "ComputeManifestGeneratedLinkerInputs" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:229)
+01:44:38.115     1>Целевой объект "ComputeCLOutputs: (идентификатор целевого объекта TargetId:230)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ComputeCLGeneratedLinkInputs" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "ComputeCLOutputs" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:230)
+01:44:38.115     1>Целевой объект "ComputeCLGeneratedLinkInputs: (идентификатор целевого объекта TargetId:231)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Link" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "ComputeCLGeneratedLinkInputs" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:231)
+01:44:38.115     1>Целевой объект "ComputeLinkInputsFromProject: (идентификатор целевого объекта TargetId:232)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Link" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "ComputeLinkInputsFromProject" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:232)
+01:44:38.115     1>Целевой объект "ComputeManifestInputsTargets: (идентификатор целевого объекта TargetId:233)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Link" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "ComputeManifestInputsTargets" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:233)
+01:44:38.115     1>Целевой объект "AssignTargetPaths: (идентификатор целевого объекта TargetId:234)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "PrepareResourceNames" зависит от него):
+                   Задача "AssignTargetPath" (Идентификатор задачи TaskId:146)
+                   Выполнение задачи "AssignTargetPath" завершено. (Идентификатор задачи TaskId:146)
+                   Задача "AssignTargetPath" (Идентификатор задачи TaskId:147)
+                   Выполнение задачи "AssignTargetPath" завершено. (Идентификатор задачи TaskId:147)
+                   Задача "AssignTargetPath" (Идентификатор задачи TaskId:148)
+                   Выполнение задачи "AssignTargetPath" завершено. (Идентификатор задачи TaskId:148)
+                   Задача "AssignTargetPath" (Идентификатор задачи TaskId:149)
+                   Выполнение задачи "AssignTargetPath" завершено. (Идентификатор задачи TaskId:149)
+01:44:38.115     1>Сборка целевого объекта "AssignTargetPaths" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:234)
+01:44:38.115     1>Целевой объект "SplitResourcesByCulture: (идентификатор целевого объекта TargetId:235)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "PrepareResourceNames" зависит от него):
+                   Задача "AssignCulture" (Идентификатор задачи TaskId:150)
+                   Выполнение задачи "AssignCulture" завершено. (Идентификатор задачи TaskId:150)
+01:44:38.115     1>Сборка целевого объекта "SplitResourcesByCulture" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:235)
+01:44:38.115     1>Целевой объект "CreateCustomManifestResourceNames: (идентификатор целевого объекта TargetId:236)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "PrepareResourceNames" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "CreateCustomManifestResourceNames" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:236)
+01:44:38.115     1>Целевой объект "PrepareResourceNames: (идентификатор целевого объекта TargetId:237)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Link" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "PrepareResourceNames" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:237)
+01:44:38.115     1>Целевой объект "MakeDirsForLink: (идентификатор целевого объекта TargetId:238)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Link" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:151)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:151)
+01:44:38.115     1>Сборка целевого объекта "MakeDirsForLink" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:238)
+01:44:38.115     1>Целевой объект "DoLinkOutputFilesMatch: (идентификатор целевого объекта TargetId:239)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Link" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "DoLinkOutputFilesMatch" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:239)
+01:44:38.115     1>Целевой объект "PreLinkEvent: (идентификатор целевого объекта TargetId:240)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Link" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "PreLinkEvent" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:240)
+01:44:38.115     1>Целевой объект "ComputeLinkSwitches: (идентификатор целевого объекта TargetId:241)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Link" зависит от него):
+01:44:38.115     1>Сборка целевого объекта "ComputeLinkSwitches" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:241)
+01:44:38.115     1>Целевой объект "Link: (идентификатор целевого объекта TargetId:242)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Link" зависит от него):
+                   Задача "Link" (Идентификатор задачи TaskId:152)
+                     C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\link.exe /ERRORREPORT:PROMPT /OUT:"E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\x64\Debug\MathLibDLL.dll" /INCREMENTAL /ILK:"x64\Debug\MathLibDLL.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:NO /manifest:embed /DEBUG /PDB:"E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\x64\Debug\MathLibDLL.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\x64\Debug\MathLibDLL.lib" /MACHINE:X64 /DLL x64\Debug\dllmain.obj
+                     x64\Debug\mathlibdll.obj
+                     x64\Debug\pch.obj (Идентификатор задачи TaskId:152)
+                        Создается библиотека E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\x64\Debug\MathLibDLL.lib и объект E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\x64\Debug\MathLibDLL.exp (Идентификатор задачи TaskId:152)
+                   Выполнение задачи "Link" завершено. (Идентификатор задачи TaskId:152)
+                   Задача "Message" (Идентификатор задачи TaskId:153)
+                     MathLibDLL.vcxproj -> E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\x64\Debug\MathLibDLL.dll (Идентификатор задачи TaskId:153)
+                   Выполнение задачи "Message" завершено. (Идентификатор задачи TaskId:153)
+01:44:38.428     1>Сборка целевого объекта "Link" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:242)
+01:44:38.428     1>Целевой объект "AfterLink: (идентификатор целевого объекта TargetId:243)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_Link" зависит от него):
+01:44:38.428     1>Сборка целевого объекта "AfterLink" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:243)
+01:44:38.428     1>Целевой объект "_Link: (идентификатор целевого объекта TargetId:244)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildLinkAction" зависит от него):
+01:44:38.428     1>Сборка целевого объекта "_Link" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:244)
+01:44:38.428     1>Целевой объект "_ALink: (идентификатор целевого объекта TargetId:245)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildLinkAction" зависит от него):
+01:44:38.428     1>Сборка целевого объекта "_ALink" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:245)
+01:44:38.428     1>Целевой объект "_Manifest: (идентификатор целевого объекта TargetId:246)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildLinkAction" зависит от него):
+01:44:38.428     1>Сборка целевого объекта "_Manifest" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:246)
+01:44:38.428     1>Целевой объект "RegisterOutput: (идентификатор целевого объекта TargetId:247)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildLinkAction" зависит от него):
+01:44:38.428     1>Сборка целевого объекта "RegisterOutput" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:247)
+01:44:38.428     1>Целевой объект "ResolvedXDCMake: (идентификатор целевого объекта TargetId:248)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_XdcMake" зависит от него):
+01:44:38.428     1>Сборка целевого объекта "ResolvedXDCMake" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:248)
+01:44:38.428     1>Целевой объект "ComputeCLCompileGeneratedXDCFiles: (идентификатор целевого объекта TargetId:249)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_XdcMake" зависит от него):
+01:44:38.428     1>Сборка целевого объекта "ComputeCLCompileGeneratedXDCFiles" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:249)
+01:44:38.428     1>Целевой объект "MakeDirsForXdcMake: (идентификатор целевого объекта TargetId:250)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_XdcMake" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:154)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:154)
+01:44:38.428     1>Сборка целевого объекта "MakeDirsForXdcMake" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:250)
+01:44:38.428     1>Целевой объект "_XdcMake: (идентификатор целевого объекта TargetId:251)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildLinkAction" зависит от него):
+01:44:38.428     1>Сборка целевого объекта "_XdcMake" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:251)
+01:44:38.428     1>Целевой объект "ComputeCLCompileGeneratedSbrFiles: (идентификатор целевого объекта TargetId:252)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BscMake" зависит от него):
+01:44:38.428     1>Сборка целевого объекта "ComputeCLCompileGeneratedSbrFiles" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:252)
+01:44:38.428     1>Целевой объект "MakeDirsForBscMake: (идентификатор целевого объекта TargetId:253)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BscMake" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:155)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:155)
+01:44:38.428     1>Сборка целевого объекта "MakeDirsForBscMake" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:253)
+01:44:38.428     1>Целевой объект "_BscMake: (идентификатор целевого объекта TargetId:254)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildLinkAction" зависит от него):
+01:44:38.428     1>Сборка целевого объекта "_BscMake" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:254)
+01:44:38.428     1>Целевой объект "BuiltProjectOutputGroup: (идентификатор целевого объекта TargetId:255)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "CreateRecipeFile" зависит от него):
+01:44:38.431     1>Сборка целевого объекта "BuiltProjectOutputGroup" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:255)
+01:44:38.431     1>Целевой объект "SatelliteDllsProjectOutputGroup: (идентификатор целевого объекта TargetId:256)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "CreateRecipeFile" зависит от него):
+01:44:38.431     1>Сборка целевого объекта "SatelliteDllsProjectOutputGroup" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:256)
+01:44:38.431     1>Целевой объект "MakeDirsForFxc: (идентификатор целевого объекта TargetId:257)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "ContentFilesProjectOutputGroup" зависит от него):
+                   Задача "MakeDir" (Идентификатор задачи TaskId:156)
+                   Выполнение задачи "MakeDir" завершено. (Идентификатор задачи TaskId:156)
+01:44:38.432     1>Сборка целевого объекта "MakeDirsForFxc" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:257)
+01:44:38.432     1>Целевой объект "ContentFilesProjectOutputGroup: (идентификатор целевого объекта TargetId:258)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "CreateRecipeFile" зависит от него):
+01:44:38.432     1>Сборка целевого объекта "ContentFilesProjectOutputGroup" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:258)
+01:44:38.432     1>Целевой объект "CreateRecipeFile: (идентификатор целевого объекта TargetId:259)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildLinkAction" зависит от него):
+                   Задача "GenerateDesktopDeployRecipe" (Идентификатор задачи TaskId:157)
+                   Выполнение задачи "GenerateDesktopDeployRecipe" завершено. (Идентификатор задачи TaskId:157)
+01:44:38.433     1>Сборка целевого объекта "CreateRecipeFile" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:259)
+01:44:38.433     1>Целевой объект "_GenerateSatelliteAssemblyInputs: (идентификатор целевого объекта TargetId:260)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "CreateSatelliteAssemblies" зависит от него):
+01:44:38.433     1>Сборка целевого объекта "_GenerateSatelliteAssemblyInputs" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:260)
+01:44:38.433     1>Целевой объект "CreateSatelliteAssemblies: (идентификатор целевого объекта TargetId:261)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildLinkAction" зависит от него):
+01:44:38.433     1>Сборка целевого объекта "CreateSatelliteAssemblies" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:261)
+01:44:38.433     1>Целевой объект "_Appverifier: (идентификатор целевого объекта TargetId:262)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildLinkAction" зависит от него):
+01:44:38.433     1>Сборка целевого объекта "_Appverifier" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:262)
+01:44:38.433     1>Целевой объект "_Deploy: (идентификатор целевого объекта TargetId:263)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildLinkAction" зависит от него):
+01:44:38.433     1>Сборка целевого объекта "_Deploy" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:263)
+01:44:38.433     1>Целевой объект "_PopulateCommonStateForGetCopyToOutputDirectoryItems: (идентификатор целевого объекта TargetId:264)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "GetCopyToOutputDirectoryItems" зависит от него):
+01:44:38.433     1>Сборка целевого объекта "_PopulateCommonStateForGetCopyToOutputDirectoryItems" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:264)
+01:44:38.433     1>Целевой объект "GetCopyToOutputDirectoryXamlAppDefs: (идентификатор целевого объекта TargetId:265)" в файле "C:\Windows\Microsoft.NET\Framework\v4.0.30319\Microsoft.Xaml.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "GetCopyToOutputDirectoryItems" зависит от него):
+                   Задача "AssignTargetPath" (Идентификатор задачи TaskId:158)
+                   Выполнение задачи "AssignTargetPath" завершено. (Идентификатор задачи TaskId:158)
+01:44:38.433     1>Сборка целевого объекта "GetCopyToOutputDirectoryXamlAppDefs" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:265)
+01:44:38.433     1>Целевой объект "GetCopyToOutputDirectoryItems: (идентификатор целевого объекта TargetId:266)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_CopySourceItemsToOutputDirectory" зависит от него):
+                   Задача "CallTarget" (Идентификатор задачи TaskId:159)
+01:44:38.433     1>Целевой объект "_GetCopyToOutputDirectoryItemsFromTransitiveProjectReferences: (идентификатор целевого объекта TargetId:267)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "GetCopyToOutputDirectoryItems" зависит от него):
+                   Задача "AssignTargetPath" (Идентификатор задачи TaskId:160)
+                   Выполнение задачи "AssignTargetPath" завершено. (Идентификатор задачи TaskId:160)
+01:44:38.436     1>Сборка целевого объекта "_GetCopyToOutputDirectoryItemsFromTransitiveProjectReferences" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:267)
+                   Выполнение задачи "CallTarget" завершено. (Идентификатор задачи TaskId:159)
+                   Задача "CallTarget" (Идентификатор задачи TaskId:161)
+01:44:38.436     1>Целевой объект "_GetCopyToOutputDirectoryItemsFromThisProject: (идентификатор целевого объекта TargetId:268)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "GetCopyToOutputDirectoryItems" зависит от него):
+                   Задача "AssignTargetPath" (Идентификатор задачи TaskId:162)
+                   Выполнение задачи "AssignTargetPath" завершено. (Идентификатор задачи TaskId:162)
+01:44:38.436     1>Сборка целевого объекта "_GetCopyToOutputDirectoryItemsFromThisProject" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:268)
+                   Выполнение задачи "CallTarget" завершено. (Идентификатор задачи TaskId:161)
+01:44:38.436     1>Сборка целевого объекта "GetCopyToOutputDirectoryItems" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:266)
+01:44:38.436     1>Целевой объект "_CopySourceItemsToOutputDirectory: (идентификатор целевого объекта TargetId:269)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "CopyFilesToOutputDirectory" зависит от него):
+01:44:38.436     1>Сборка целевого объекта "_CopySourceItemsToOutputDirectory" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:269)
+01:44:38.436     1>Целевой объект "_CheckForCompileOutputs: (идентификатор целевого объекта TargetId:270)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "CopyFilesToOutputDirectory" зависит от него):
+01:44:38.436     1>Сборка целевого объекта "_CheckForCompileOutputs" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:270)
+01:44:38.436     1>Целевой объект "CopyFilesToOutputDirectory: (идентификатор целевого объекта TargetId:271)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "PrepareForRun" зависит от него):
+01:44:38.436     1>Сборка целевого объекта "CopyFilesToOutputDirectory" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:271)
+01:44:38.436     1>Целевой объект "PrepareForRun: (идентификатор целевого объекта TargetId:272)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildLinkAction" зависит от него):
+01:44:38.436     1>Сборка целевого объекта "PrepareForRun" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:272)
+01:44:38.436     1>Целевой объект "PostBuildEvent: (идентификатор целевого объекта TargetId:273)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "_BuildLinkAction" зависит от него):
+01:44:38.436     1>Сборка целевого объекта "PostBuildEvent" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:273)
+01:44:38.436     1>Целевой объект "_BuildLinkAction: (идентификатор целевого объекта TargetId:274)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "BuildLink" зависит от него):
+01:44:38.436     1>Сборка целевого объекта "_BuildLinkAction" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:274)
+01:44:38.436     1>Целевой объект "BuildLink: (идентификатор целевого объекта TargetId:275)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Build" зависит от него):
+01:44:38.436     1>Сборка целевого объекта "BuildLink" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:275)
+01:44:38.436     1>Целевой объект "AfterBuild: (идентификатор целевого объекта TargetId:276)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.BuildSteps.Targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Build" зависит от него):
+01:44:38.436     1>Сборка целевого объекта "AfterBuild" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:276)
+01:44:38.436     1>Целевой объект "_CleanGetCurrentAndPriorFileWrites: (идентификатор целевого объекта TargetId:277)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "IncrementalClean" зависит от него):
+                   Задача "ReadLinesFromFile" (Идентификатор задачи TaskId:163)
+                   Выполнение задачи "ReadLinesFromFile" завершено. (Идентификатор задачи TaskId:163)
+                   Задача "ConvertToAbsolutePath" (Идентификатор задачи TaskId:164)
+                   Выполнение задачи "ConvertToAbsolutePath" завершено. (Идентификатор задачи TaskId:164)
+                   Задача "FindUnderPath" (Идентификатор задачи TaskId:165)
+                   Выполнение задачи "FindUnderPath" завершено. (Идентификатор задачи TaskId:165)
+                   Задача "FindUnderPath" (Идентификатор задачи TaskId:166)
+                   Выполнение задачи "FindUnderPath" завершено. (Идентификатор задачи TaskId:166)
+                   Задача "FindUnderPath" (Идентификатор задачи TaskId:167)
+                   Выполнение задачи "FindUnderPath" завершено. (Идентификатор задачи TaskId:167)
+                   Задача "RemoveDuplicates" (Идентификатор задачи TaskId:168)
+                   Выполнение задачи "RemoveDuplicates" завершено. (Идентификатор задачи TaskId:168)
+01:44:38.438     1>Сборка целевого объекта "_CleanGetCurrentAndPriorFileWrites" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:277)
+01:44:38.438     1>Целевой объект "IncrementalClean: (идентификатор целевого объекта TargetId:278)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Build" зависит от него):
+                   Задача "FindUnderPath" (Идентификатор задачи TaskId:169)
+                   Выполнение задачи "FindUnderPath" завершено. (Идентификатор задачи TaskId:169)
+                   Задача "FindUnderPath" (Идентификатор задачи TaskId:170)
+                   Выполнение задачи "FindUnderPath" завершено. (Идентификатор задачи TaskId:170)
+                   Задача "Delete" (Идентификатор задачи TaskId:171)
+                   Выполнение задачи "Delete" завершено. (Идентификатор задачи TaskId:171)
+                   Задача "RemoveDuplicates" (Идентификатор задачи TaskId:172)
+                   Выполнение задачи "RemoveDuplicates" завершено. (Идентификатор задачи TaskId:172)
+                   Задача "WriteLinesToFile" (Идентификатор задачи TaskId:173)
+                   Выполнение задачи "WriteLinesToFile" завершено. (Идентификатор задачи TaskId:173)
+01:44:38.442     1>Сборка целевого объекта "IncrementalClean" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:278)
+01:44:38.442     1>Целевой объект "TlogCleanup: (идентификатор целевого объекта TargetId:279)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Build" зависит от него):
+                   Задача "CleanupStaleTlogItems" (Идентификатор задачи TaskId:174)
+                   Выполнение задачи "CleanupStaleTlogItems" завершено. (Идентификатор задачи TaskId:174)
+01:44:38.442     1>Сборка целевого объекта "TlogCleanup" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:279)
+01:44:38.442     1>Целевой объект "FinalizeBuildStatus: (идентификатор целевого объекта TargetId:280)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Build" зависит от него):
+                   Задача "Delete" (Идентификатор задачи TaskId:175)
+                   Выполнение задачи "Delete" завершено. (Идентификатор задачи TaskId:175)
+                   Задача "Touch" (Идентификатор задачи TaskId:176)
+                   Выполнение задачи "Touch" завершено. (Идентификатор задачи TaskId:176)
+01:44:38.446     1>Сборка целевого объекта "FinalizeBuildStatus" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:280)
+01:44:38.446     1>Целевой объект "Build: (идентификатор целевого объекта TargetId:281)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.BuildSteps.Targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Rebuild" зависит от него):
+01:44:38.446     1>Сборка целевого объекта "Build" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:281)
+01:44:38.446     1>Целевой объект "AfterRebuild: (идентификатор целевого объекта TargetId:282)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (целевой объект "Rebuild" зависит от него):
+01:44:38.446     1>Сборка целевого объекта "AfterRebuild" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:282)
+01:44:38.446     1>Целевой объект "Rebuild: (идентификатор целевого объекта TargetId:283)" в файле "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.BuildSteps.Targets" из проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" (точка входа):
+01:44:38.446     1>Сборка целевого объекта "Rebuild" в проекте "MathLibDLL.vcxproj" завершена.: (идентификатор целевого объекта TargetId:283)
+01:44:38.446     1>Сборка проекта "E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj" завершена (целевые объекты Rebuild).
+
+Итоги по проекту:
+     1736 мс вызовов   1 E:\пи\2 сем\оаип\5 лабораторная\5lab\MathLibDLL\MathLibDLL.vcxproj
+               1736 мс вызовов   1 Rebuild                                 
+
+Итоги по целям:
+        0 мс вызовов   1 SelectClCompile                         
+        0 мс вызовов   1 ComputeLinkSwitches                     
+        0 мс вызовов   1 PreLinkEvent                            
+        0 мс вызовов   1 DoLinkOutputFilesMatch                  
+        0 мс вызовов   1 MakeDirsForLink                         
+        0 мс вызовов   1 PrepareResourceNames                    
+        0 мс вызовов   1 CreateCustomManifestResourceNames       
+        0 мс вызовов   1 SplitResourcesByCulture                 
+        0 мс вызовов   1 AssignTargetPaths                       
+        0 мс вызовов   1 ComputeManifestInputsTargets            
+        0 мс вызовов   1 ComputeLinkInputsFromProject            
+        0 мс вызовов   1 ComputeCLGeneratedLinkInputs            
+        0 мс вызовов   1 ComputeCLOutputs                        
+        0 мс вызовов   1 ComputeManifestGeneratedLinkerInputs    
+        0 мс вызовов   1 ComputeRCGeneratedLinkInputs            
+        0 мс вызовов   1 ComputeRCOutputs                        
+        0 мс вызовов   1 BeforeLink                              
+        0 мс вызовов   1 ComputeLegacyManifestEmbedding          
+        0 мс вызовов   1 BuildLinkTraverse                       
+        0 мс вызовов   1 BuildCompile                            
+        0 мс вызовов   1 _BuildCompileAction                     
+        0 мс вызовов   1 AfterBuildCompileEvent                  
+        0 мс вызовов   1 _ResourceCompile                        
+        0 мс вызовов   1 AfterResourceCompile                    
+        0 мс вызовов   1 BeforeResourceCompile                   
+        0 мс вызовов   1 _ClCompile                              
+        0 мс вызовов   1 AfterClCompile                          
+        0 мс вызовов   1 AfterRebuild                            
+        0 мс вызовов   1 AfterLink                               
+        0 мс вызовов   1 WarnCompileDuplicatedFilename           
+        0 мс вызовов   1 _Link                                   
+        0 мс вызовов   1 _Manifest                               
+        0 мс вызовов   1 Build                                   
+        0 мс вызовов   1 TlogCleanup                             
+        0 мс вызовов   1 AfterBuild                              
+        0 мс вызовов   1 BuildLink                               
+        0 мс вызовов   1 _BuildLinkAction                        
+        0 мс вызовов   1 PostBuildEvent                          
+        0 мс вызовов   1 PrepareForRun                           
+        0 мс вызовов   1 CopyFilesToOutputDirectory              
+        0 мс вызовов   1 _CheckForCompileOutputs                 
+        0 мс вызовов   1 _CopySourceItemsToOutputDirectory       
+        0 мс вызовов   1 _GetCopyToOutputDirectoryItemsFromThisProject
+        0 мс вызовов   1 GetCopyToOutputDirectoryXamlAppDefs     
+        0 мс вызовов   1 _PopulateCommonStateForGetCopyToOutputDirectoryItems
+        0 мс вызовов   1 _Deploy                                 
+        0 мс вызовов   1 _Appverifier                            
+        0 мс вызовов   1 CreateSatelliteAssemblies               
+        0 мс вызовов   1 _GenerateSatelliteAssemblyInputs        
+        0 мс вызовов   1 ContentFilesProjectOutputGroup          
+        0 мс вызовов   1 SatelliteDllsProjectOutputGroup         
+        0 мс вызовов   1 _BscMake                                
+        0 мс вызовов   1 MakeDirsForBscMake                      
+        0 мс вызовов   1 ComputeCLCompileGeneratedSbrFiles       
+        0 мс вызовов   1 _XdcMake                                
+        0 мс вызовов   1 MakeDirsForXdcMake                      
+        0 мс вызовов   1 ComputeCLCompileGeneratedXDCFiles       
+        0 мс вызовов   1 ResolvedXDCMake                         
+        0 мс вызовов   1 RegisterOutput                          
+        0 мс вызовов   1 _ALink                                  
+        0 мс вызовов   1 ComputeReferenceCLInput                 
+        0 мс вызовов   1 Rebuild                                 
+        0 мс вызовов   1 FindReferenceAssembliesForReferences    
+        0 мс вызовов   1 AfterClean                              
+        0 мс вызовов   1 BeforeBuildGenerateSources              
+        0 мс вызовов   1 BuildGenerateSourcesTraverse            
+        0 мс вызовов   1 BeforeCppClean                          
+        0 мс вызовов   1 ResolveReferences                       
+        0 мс вызовов   1 AfterResolveReferences                  
+        0 мс вызовов   1 ResolveAssemblyReferences               
+        0 мс вызовов   1 ExpandSDKReferences                     
+        0 мс вызовов   1 ResolveSDKReferences                    
+        0 мс вызовов   1 AfterCppClean                           
+        0 мс вызовов   1 SetCABuildNativeEnvironmentVariables    
+        0 мс вызовов   1 _CheckWindowsSDKInstalled               
+        0 мс вызовов   1 GetReferencedVCProjectsInfo             
+        0 мс вызовов   1 SetBuildDefaultEnvironmentVariables     
+        0 мс вызовов   1 GetReferenceAssemblyPaths               
+        0 мс вызовов   1 GetFrameworkPaths                       
+        0 мс вызовов   1 ResolveProjectReferences                
+        0 мс вызовов   1 BeforeResolveReferences                 
+        0 мс вызовов   1 _PrepareForBuild                        
+        0 мс вызовов   1 Clean                                   
+        0 мс вызовов   1 SelectCustomBuild                       
+        0 мс вызовов   1 _SelectedFiles                          
+        0 мс вызовов   1 CleanPublishFolder                      
+        0 мс вызовов   1 ComputeCLInputPDBName                   
+        0 мс вызовов   1 BeforeRebuild                           
+        0 мс вызовов   1 _PrepareForClean                        
+        0 мс вызовов   1 BeforeClean                             
+        0 мс вызовов   1 IgnoreJavaScriptOutputAssembly          
+        0 мс вызовов   1 _SplitProjectReferencesByFileExistence  
+        0 мс вызовов   1 BeforeClCompile                         
+        0 мс вызовов   1 _AddOutputPathToGlobalPropertiesToRemove
+        0 мс вызовов   1 ComputeCustomBuildOutput                
+        0 мс вызовов   1 BuildGenerateSources                    
+        0 мс вызовов   1 BuildCompileTraverse                    
+        0 мс вызовов   1 PrepareProjectReferences                
+        0 мс вызовов   1 AfterBuildGenerateSourcesEvent          
+        0 мс вызовов   1 AfterBuildGenerateSources               
+        0 мс вызовов   1 _Midl                                   
+        0 мс вызовов   1 AfterMidl                               
+        0 мс вызовов   1 ComputeMIDLGeneratedCompileInputs       
+        0 мс вызовов   1 CleanReferencedProjects                 
+        0 мс вызовов   1 _Xsd                                    
+        0 мс вызовов   1 CopyFileToFolders                       
+        0 мс вызовов   1 _BuildGenerateSourcesAction             
+        0 мс вызовов   1 CppClean                                
+        1 мс вызовов   1 _PrepareForReferenceResolution          
+        1 мс вызовов   1 MakeDirsForFxc                          
+        1 мс вызовов   1 PGInstrumentedClean                     
+        1 мс вызовов   1 GetResolvedWinMD                        
+        1 мс вызовов   1 MakeDirsForMidl                         
+        1 мс вызовов   1 MakeDirsForCl                           
+        1 мс вызовов   1 _GetProjectReferenceTargetFrameworkProperties
+        1 мс вызовов   1 ComputeStdModulesCompileInputs          
+        1 мс вызовов   1 SetTelemetryEnvironmentVariables        
+        1 мс вызовов   1 SetCppLanguageStandardCapabilities      
+        1 мс вызовов   1 AssignProjectConfiguration              
+        1 мс вызовов   1 PreBuildEvent                           
+        1 мс вызовов   1 _CheckForInvalidConfigurationAndPlatform
+        1 мс вызовов   1 CustomBuild                             
+        1 мс вызовов   1 AddExternalIncludDirectoriesToPaths     
+        1 мс вызовов   1 _PrepareForRebuild                      
+        1 мс вызовов   1 CreateRecipeFile                        
+        2 мс вызовов   1 InitializeBuildStatus                   
+        2 мс вызовов   1 SetModuleDependencies                   
+        2 мс вызовов   1 MakeDirsForResourceCompile              
+        2 мс вызовов   1 _CleanGetCurrentAndPriorFileWrites      
+        3 мс вызовов   1 GetCopyToOutputDirectoryItems           
+        3 мс вызовов   1 _GetCopyToOutputDirectoryItemsFromTransitiveProjectReferences
+        3 мс вызовов   1 BuiltProjectOutputGroup                 
+        4 мс вызовов   1 IncrementalClean                        
+        4 мс вызовов   1 CoreClean                               
+        4 мс вызовов   1 FinalizeBuildStatus                     
+        6 мс вызовов   1 PrepareForBuild                         
+       10 мс вызовов   1 FixupCLCompileOptions                   
+       31 мс вызовов   1 CoreCppClean                            
+      313 мс вызовов   1 Link                                    
+     1332 мс вызовов   1 ClCompile                               
+
+Итоги по задачам:
+        0 мс вызовов   1 CheckVCToolsetVersion                   
+        0 мс вызовов   1 GenerateDesktopDeployRecipe             
+        0 мс вызовов   1 AssignCulture                           
+        0 мс вызовов   3 GetOutOfDateItems                       
+        0 мс вызовов   1 ConvertToAbsolutePath                   
+        0 мс вызовов   1 SetRidAgnosticValueForProjects          
+        0 мс вызовов   1 CleanupStaleTlogItems                   
+        0 мс вызовов   3 RemoveDuplicates                        
+        0 мс вызовов  11 SetEnv                                  
+        1 мс вызовов   7 FindUnderPath                           
+        1 мс вызовов   1 MSBuild                                 
+        1 мс вызовов   1 GetLibraryModuleSources                 
+        1 мс вызовов   1 AssignProjectConfiguration              
+        1 мс вызовов   7 Delete                                  
+        1 мс вызовов   1 SetModuleDependencies                   
+        1 мс вызовов   3 Message                                 
+        2 мс вызовов   3 ReadLinesFromFile                       
+        3 мс вызовов   1 VCMessage                               
+        3 мс вызовов   7 AssignTargetPath                        
+        3 мс вызовов   2 CallTarget                              
+        4 мс вызовов   2 Touch                                   
+        5 мс вызовов  13 MakeDir                                 
+       12 мс вызовов   1 CppClean                                
+       25 мс вызовов   4 WriteLinesToFile                        
+      306 мс вызовов   1 Link                                    
+     1331 мс вызовов   2 CL                                      
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:01.73
